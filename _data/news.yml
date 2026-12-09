@@ -1,13 +1,13 @@
 # Short research news for the home page (newest first). Keep to three or four items.
-- date: Jun 2026
+- date: Dec 2026
+  text: The Horizon Europe project HumAIne was successfully completed at its final review in Brussels.
+  link: /projects/#humaine
+- date: Nov 2026
   text: Started work on ELEXAI, a Horizon Europe project coordinated by JSI that connects lexicographic data with large language models.
   link: /projects/#elexai
-- date: 2026
+- date: Oct 2026
+  text: Best paper award at SiKDD 2026, with Domen Jeršek and Blaž Kažič, for feedback-aware retrieval in IT support.
+  link: /news/
+- date: Oct 2026
   text: Four co-authored papers at SiKDD 2026, on retrieval for IT support, active learning, power-grid security and semiconductor defect detection.
   link: /publications/#recent-conference-papers
-- date: 2025
-  text: Five co-authored papers at SiKDD 2025, including predictive maintenance and LLM-based news analysis for risk management.
-  link: /publications/#recent-conference-papers
-- date: Oct 2024
-  text: Invited lecture on data-driven techniques for manufacturing at the APRIORI training event in Ljubljana.
-  link: /teaching/

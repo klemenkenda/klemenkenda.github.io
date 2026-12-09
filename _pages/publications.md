@@ -144,7 +144,7 @@ last_verified: 2026-12-09
 
 - **Klemen Kenda** (2022). *Online multi-target regression on water consumption data streams*. Presented at the Ninth International Conference on Environmental Management, Engineering, Planning and Economics (CEMEPE 2022) and SECOTOX Conference, June 5-9, 2022, Mykonos Island, Greece. [COBISS](https://plus-legacy.cobiss.net/cobiss/si/sl/bib/110736643).
 
-- **Klemen Kenda**, Gregor Petkovšek, Matej Erznožnik, Žan Stanonik, Jaka Škerl (2021). *Towards a holistic methodology for leakage prediction in water distribution network*. Presented at Eighth International Conference on Environmental Management, Engineering, Planning and Economics (CEMEPE 2021) and SECOTOX Conference, July 20-24, 2021, Thessaloniki, Greece. [COBISS](https://plus-legacy.cobiss.net/cobiss/si/sl/bib/105444867).
+- **Klemen Kenda**, Gal Petkovšek, Matic Erznožnik, Žan Stanonik, Jaka Škerl (2021). *Towards a holistic methodology for leakage prediction in water distribution network*. Presented at Eighth International Conference on Environmental Management, Engineering, Planning and Economics (CEMEPE 2021) and SECOTOX Conference, July 20-24, 2021, Thessaloniki, Greece. [COBISS](https://plus-legacy.cobiss.net/cobiss/si/sl/bib/105444867).
 
 - Miha Cimperman, **Klemen Kenda** (2020). *Streaming data forecast analytics for industrial implementation*. 9th International Young Scientists Conference in Computational Science (YSC 2020). [Source](https://ysc.actcognitive.org/program/miha-cimperman-and-klemen-kenda-streaming-data-forecast-analytics-for-industrial-implementation) · [COBISS](https://plus-legacy.cobiss.net/cobiss/si/sl/bib/28308995).
 

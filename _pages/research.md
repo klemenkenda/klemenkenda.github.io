@@ -46,7 +46,9 @@ In FACTLOG, STAR and HumAIne I worked on AI that supports people in industrial d
 - Explanations enriched with external knowledge
 - Active learning
 - Knowledge graphs combined with language models
-- Retrieval for IT support and predictive maintenance (recent work)
+- Retrieval for IT support and predictive maintenance
+
+In the EU **APRIORI** doctoral network I supervise the PhD research of **Sidorela Uku** on data-driven quality control in manufacturing. Our first paper compares feature-selection and class-imbalance methods for semiconductor defect detection on the SECOM dataset (SiKDD 2026).
 
 **Key work:** [Industry 5.0 architecture](https://doi.org/10.1080/00207543.2022.2138611) · [Cognitive twins](https://doi.org/10.3390/info13010033) · [Knowledge-enriched explanations](https://doi.org/10.3390/fi14050134)
 {: .key-work}

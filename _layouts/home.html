@@ -46,18 +46,25 @@ layout: default
   <div class="container">
     <div class="section__head">
       <h2>Projects</h2>
-      <a href="{{ '/projects/' | relative_url }}">All projects</a>
+      <div class="band-controls">
+        <button type="button" class="band-btn" data-band="projects-band" data-dir="-1" aria-label="Scroll projects left" hidden>&#8249;</button>
+        <button type="button" class="band-btn" data-band="projects-band" data-dir="1" aria-label="Scroll projects right" hidden>&#8250;</button>
+        <a href="{{ '/projects/' | relative_url }}">All projects</a>
+      </div>
     </div>
-    <ul class="logo-wall">
-      {%- assign all = site.data.projects.current | concat: site.data.projects.past -%}
-      {%- for p in all -%}
-      <li>
-        <a href="{{ '/projects/' | relative_url }}#{{ p.id }}" title="{{ p.name }}: {{ p.title }} ({{ p.years }})">
-          {%- if p.logo -%}<img src="{{ p.logo | relative_url }}" alt="{{ p.name }}" loading="lazy">{%- else -%}<span class="logo-wall__name">{{ p.name }}</span>{%- endif -%}
-        </a>
-      </li>
-      {%- endfor -%}
-    </ul>
+    <div class="band" id="projects-band" role="region" aria-label="Projects" tabindex="0">
+      <ul class="band__track">
+        {%- assign all = site.data.projects.current | concat: site.data.projects.past -%}
+        {%- for p in all -%}
+        <li class="band__item">
+          <a href="{{ '/projects/' | relative_url }}#{{ p.id }}" title="{{ p.name }}: {{ p.title }} ({{ p.years }})" draggable="false">
+            <span class="band__logo">{%- if p.logo -%}<img src="{{ p.logo | relative_url }}" alt="{{ p.name }}" loading="lazy" draggable="false">{%- else -%}<span class="band__name">{{ p.name }}</span>{%- endif -%}</span>
+            <span class="band__meta">{{ p.years }}</span>
+          </a>
+        </li>
+        {%- endfor -%}
+      </ul>
+    </div>
   </div>
 </section>
 

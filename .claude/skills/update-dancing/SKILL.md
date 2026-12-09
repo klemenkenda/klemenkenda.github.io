@@ -25,7 +25,9 @@ Useful public sources:
 
 - `https://westie.si/` — public classes, workshops and contact information.
 - `https://westie.si/o-naju` — biographies of Klemen Kenda and Nives Đorđević.
-- `https://wsdc.westie.si/dancer/21303` — Slovenian community results profile, attributed there to the WSDC Points Registry. It is not the official registry itself.
+- `https://points.worldsdc.com/` — official WSDC Points Registry; look up ID 21303. This is the only results source to link on public pages.
+- `https://wcs.si/` and `https://www.facebook.com/groups/WestCoastSwingSlovenija/` — Slovenian WCS community; link these for community.
+- Do not link `wsdc.westie.si` (a community mirror) or the old community FAQ on public pages.
 - Follow the public profile's link to the official WSDC registry when exact points, eligibility or a disputed result needs verification.
 
 Identity anchors: **Klemen Kenda**, **WSDC ID 21303**, teaching partner **Nives Đorđević**, **West Coast Swing**, Ljubljana. Recheck time-sensitive claims rather than treating this skill as a live biography.

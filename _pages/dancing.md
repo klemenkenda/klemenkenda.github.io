@@ -9,17 +9,22 @@ last_verified: 2026-12-09
 
 # Dancing
 
-I dance and teach **West Coast Swing**. I first encountered the dance more than a decade ago and have been dancing actively since **2022**. I compete as an **Intermediate leader**. [Public biography](https://westie.si/o-naju).
+I dance and teach **West Coast Swing**. I first encountered the dance more than a decade ago and have been dancing actively since **2022**. I compete as an **Intermediate leader**.
+
+<figure class="page-figure">
+  <img src="{{ '/assets/img/dancing/garda-winter-swing-2025.jpg' | relative_url }}" width="1400" height="931" loading="lazy" alt="Klemen Kenda smiling while dancing West Coast Swing with a partner on the dance floor at Garda Winter Swing 2025.">
+  <figcaption>Jack &amp; Jill pro–winner show, Garda Winter Swing 2025. Photo: Garda Winter Swing.</figcaption>
+</figure>
 
 ## Teaching dance
 
 I teach with **Nives Đorđević** at **Dancing Buddha** in Ljubljana. I began leading classes independently in **2025**. Our public site, **[Westie](https://westie.si/)**, has current courses, workshops, private-lesson information and contact details.
 
-My public biography also describes my **Jack & Jill competition handbook**. [About us](https://westie.si/o-naju) · [Handbook and materials](https://westie.si/gradivo).
+I wrote a **Jack & Jill competition handbook**. [Handbook and materials](https://westie.si/gradivo).
 
 ## Competition highlights
 
-My **WSDC ID is 21303**. The [Slovenian community results profile](https://wsdc.westie.si/dancer/21303), which attributes its data to the WSDC Points Registry, records:
+WSDC ID **21303** ([WSDC Points Registry](https://points.worldsdc.com/)):
 
 | Year | Event | Division and role | Result |
 |---|---|---|---|
@@ -31,10 +36,8 @@ My **WSDC ID is 21303**. The [Slovenian community results profile](https://wsdc.
 | 2025 | Hungarian Open | Novice, leader | 3rd |
 | 2023 | BudaFest | Newcomer, leader | 2nd |
 
-“Finalist” is preserved where the public registry reports **F**, without inferring an exact placing. These are selected point-recorded results, not a complete list of competitions.
-
 ## Learning and community
 
-West Coast Swing combines technique, connection, musical interpretation and improvisation. For public classes and events, visit [Westie](https://westie.si/). The [Slovenian WCS community FAQ](https://wcs-slovenija.weebly.com/faq.html) also lists teaching opportunities.
+Classes and events: [Westie](https://westie.si/). The Slovenian community is at [wcs.si](https://wcs.si/) and in the [West Coast Swing Slovenija Facebook group](https://www.facebook.com/groups/WestCoastSwingSlovenija/).
 
 <!-- Maintenance: use the Claude update-dancing skill. Keep private reference addresses, private lesson notes and archive media out of all publishable files. -->

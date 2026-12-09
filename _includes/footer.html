@@ -2,7 +2,7 @@
   <div class="container site-footer__inner">
     <div>
       <p class="site-footer__name">{{ site.author.name }}</p>
-      <p>{{ site.affiliation.department }}<br>{{ site.affiliation.institute }}<br>{{ site.affiliation.address }}</p>
+      <p><a href="{{ site.affiliation.department_url }}">{{ site.affiliation.department }}</a><br>{{ site.affiliation.institute }}<br>{{ site.affiliation.address }}</p>
       <p><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
     </div>
     <div>
@@ -13,7 +13,7 @@
     </div>
     <div>
       <p class="site-footer__label">Outside research</p>
-      <p>I compete in <a href="{{ '/orienteering/' | relative_url }}">orienteering</a> and teach <a href="{{ '/dancing/' | relative_url }}">West Coast Swing</a>.</p>
+      <p>I compete in <a href="{{ '/orienteering/' | relative_url }}">orienteering</a>, teach <a href="{{ '/dancing/' | relative_url }}">west coast swing</a> and play <a href="{{ '/guitar/' | relative_url }}">classical guitar</a>. Earlier I was a <a href="{{ '/scouting/' | relative_url }}">scout leader</a> and spent years in <a href="{{ '/web-development/' | relative_url }}">web development</a>.</p>
     </div>
   </div>
   <div class="container site-footer__bottom">© {{ site.time | date: "%Y" }} {{ site.author.name }}</div>

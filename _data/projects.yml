@@ -125,6 +125,15 @@ past:
     url: https://cordis.europa.eu/project/id/600074
     logo: /assets/img/logos/nrg4cast.png
     summary: Real-time energy forecasting; I led the deliverables on modelling the complex data space and on root cause analysis.
+  - id: planetdata
+    name: PlanetData
+    title: Network of Excellence on large-scale data management
+    years: 2010–2014
+    programme: FP7
+    url: https://cordis.europa.eu/project/id/257641
+    logo:
+    summary: Network of Excellence on publishing and managing data on the Web at scale, including stream data, data quality and context. I took part through the Jožef Stefan Institute.
+    # TODO: owner to confirm personal participation dates and contribution (supplied as "around 2010, maybe earlier").
 
 industry:
   - name: Senira.ai

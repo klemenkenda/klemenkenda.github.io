@@ -13,9 +13,12 @@ All page content lives in **`_pages/`** (one Markdown file per page; the URL com
 | `_pages/research.md` | Research areas and representative work |
 | `_pages/publications.md` | Generated selected bibliography and full-record links |
 | `_pages/projects.md` | Qlector, Senira.ai and Seensy involvement; 13 research-project entries; software and community work |
-| `_pages/teaching.md` | Teaching assistantship, technical presentations and dance teaching |
+| `_pages/teaching.md` | Courses (Sensor Data Analysis, with slide PDF in `assets/teaching/`), supervision and talks |
 | `_pages/orienteering.md` | Competition, federation service and event organisation |
 | `_pages/dancing.md` | Public WCS biography, teaching and selected results |
+| `_pages/guitar.md` | Classical guitar programme, performances and *Tabor* column |
+| `_pages/scouting.md` | Scout (ZTS) roles, training and writing |
+| `_pages/web-development.md` | Web-development timeline and selected projects |
 | `_pages/news.md` | Dated, evidenced milestones |
 | `_pages/contact.md` | Professional address and confirmed public profiles |
 

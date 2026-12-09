@@ -1,7 +1,7 @@
 ---
 title: Projects
 description: European and national research projects, industry work and research software.
-lead: European and national research projects I have worked on at the Jožef Stefan Institute, plus industry work and software. Dates are project lifetimes.
+lead: European and national research projects I have worked on at the Jožef Stefan Institute, plus industry work and software.
 layout: projects
 permalink: /projects/
 nav_order: 4

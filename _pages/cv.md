@@ -38,13 +38,22 @@ Co-supervisor of bachelor's theses at the University of Ljubljana: Domen Hočeva
 
 ## Awards and service
 
+- **2026:** best paper award at SiKDD 2026 for *Exploring Feedback-Aware Retrieval for IT Support First-Reply Generation*, with Domen Jeršek and Blaž Kažič.
 - **2011:** third prize, ESWC AI Mash-up competition (with Carolina Fortuna).
 - Reviewer for *Water*.
 
 ## Skills
 
-Python, JavaScript, C/C++, SQL, scikit-learn, pandas, QMiner, Git.
+- **Languages:** Python · TypeScript · JavaScript · PHP · C/C++ · SQL
+- **Machine learning:** scikit-learn · PyTorch · LightGBM · Hugging Face Transformers · sentence-transformers · time-series foundation models · QMiner
+- **Data:** NumPy · SciPy · DuckDB
+- **Geospatial:** GDAL · rasterio · geopandas · shapely · pyproj · Google Earth Engine · Sentinel · Landsat
+- **Language models:** RAG · FAISS · pgvector · OpenAI API · spaCy
+- **Streaming and IoT:** MQTT · Kafka
+- **Web:** PHP · React · Next.js · Vite · Tailwind CSS · FastAPI · Flask
+- **Databases:** PostgreSQL · MySQL/MariaDB · Redis
+- **Infrastructure:** Docker · Docker Compose · AWS · Terraform · Slurm · HPC · Keycloak · Git · pytest
 
 ## Outside research
 
-President of the Slovenian Orienteering Federation (elected 2014), event director of Cerkno Cup / SEEOC–SEEMOC 2018, and West Coast Swing instructor in Ljubljana.
+President of the Slovenian Orienteering Federation (elected 2014), event director of Cerkno Cup 2018 (which hosted the South East European Orienteering and Masters Orienteering Championships), and West Coast Swing instructor in Ljubljana.
