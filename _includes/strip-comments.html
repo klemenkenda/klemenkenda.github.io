@@ -1,0 +1,12 @@
+{%- comment -%}
+  Removes HTML comments (editorial TODO notes) from rendered content so they
+  never reach the published page source.  Usage:
+    {% capture clean %}{% include strip-comments.html html=content %}{% endcapture %}
+{%- endcomment -%}
+{%- assign _chunks = include.html | split: '<!--' -%}
+{%- for _c in _chunks -%}
+  {%- if forloop.first -%}{{ _c }}{%- else -%}
+    {%- assign _tail = _c | split: '-->' -%}
+    {%- for _t in _tail offset: 1 -%}{{ _t }}{%- unless forloop.last -%}-->{%- endunless -%}{%- endfor -%}
+  {%- endif -%}
+{%- endfor -%}

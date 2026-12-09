@@ -1,0 +1,88 @@
+---
+layout: default
+---
+{%- capture clean -%}{% include strip-comments.html html=content %}{%- endcapture -%}
+{%- assign works = site.data.publications.publications -%}
+
+<section class="intro">
+  <div class="container intro__grid">
+    <div class="intro__text">
+      <h1>{{ site.title }}</h1>
+      <p class="intro__role">{{ page.role | default: site.tagline }}</p>
+      <div class="intro__bio">{{ clean }}</div>
+      <p class="intro__links">
+        <a href="mailto:{{ site.author.email }}">Email</a>
+        <a href="https://orcid.org/0000-0002-4918-0650">ORCID</a>
+        <a href="https://github.com/klemenkenda">GitHub</a>
+        <a href="https://bib.cobiss.net/biblioweb/biblio/si/slv/cris/34645">COBISS</a>
+        <a href="{{ '/cv/' | relative_url }}">CV</a>
+      </p>
+    </div>
+    {%- if page.hero_image -%}
+    <figure class="intro__photo">
+      <img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_image_alt | default: site.title }}">
+    </figure>
+    {%- endif -%}
+  </div>
+</section>
+
+<section class="section container">
+  <div class="section__head">
+    <h2>Research</h2>
+    <a href="{{ '/research/' | relative_url }}">More about my research</a>
+  </div>
+  <ol class="themes">
+    {%- for t in site.data.themes -%}
+    <li class="theme">
+      <span class="theme__num">{{ forloop.index | prepend: '0' }}</span>
+      <h3><a href="{{ t.link | relative_url }}">{{ t.title }}</a></h3>
+      <p>{{ t.text }}</p>
+    </li>
+    {%- endfor -%}
+  </ol>
+</section>
+
+<section class="section section--tint">
+  <div class="container">
+    <div class="section__head">
+      <h2>Projects</h2>
+      <a href="{{ '/projects/' | relative_url }}">All projects</a>
+    </div>
+    <ul class="logo-wall">
+      {%- assign all = site.data.projects.current | concat: site.data.projects.past -%}
+      {%- for p in all -%}
+      <li>
+        <a href="{{ '/projects/' | relative_url }}#{{ p.id }}" title="{{ p.name }}: {{ p.title }} ({{ p.years }})">
+          {%- if p.logo -%}<img src="{{ p.logo | relative_url }}" alt="{{ p.name }}" loading="lazy">{%- else -%}<span class="logo-wall__name">{{ p.name }}</span>{%- endif -%}
+        </a>
+      </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+
+<section class="section container two-col">
+  <div>
+    <div class="section__head">
+      <h2>Selected publications</h2>
+      <a href="{{ '/publications/' | relative_url }}">Full list</a>
+    </div>
+    <ul class="pubs">
+      {%- for id in site.data.featured -%}
+        {%- assign w = works | where: "id", id | first -%}
+        {%- if w -%}{% include pub.html w=w %}{%- endif -%}
+      {%- endfor -%}
+    </ul>
+  </div>
+  <aside>
+    <div class="section__head">
+      <h2>News</h2>
+      <a href="{{ '/news/' | relative_url }}">All news</a>
+    </div>
+    <ul class="news">
+      {%- for n in site.data.news -%}
+      <li><span class="news__date">{{ n.date }}</span> {% if n.link %}<a href="{{ n.link | relative_url }}">{{ n.text }}</a>{% else %}{{ n.text }}{% endif %}</li>
+      {%- endfor -%}
+    </ul>
+  </aside>
+</section>

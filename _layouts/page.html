@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{%- capture clean -%}{% include strip-comments.html html=content %}{%- endcapture -%}
+{%- if clean contains '</h1>' -%}
+  {%- assign parts = clean | split: '</h1>' -%}
+  {%- assign title = parts[0] | append: '</h1>' -%}
+  {%- assign body = clean | remove_first: title -%}
+{%- else -%}
+  {%- capture title %}<h1>{{ page.title }}</h1>{% endcapture -%}
+  {%- assign body = clean -%}
+{%- endif -%}
+
+<div class="container page{% if page.page_class %} page--{{ page.page_class }}{% endif %}">
+  <header class="page__head">
+    {{ title }}
+    {%- assign lead = page.lead | default: page.description -%}{%- if lead -%}<p class="page__lead">{{ lead }}</p>{%- endif -%}
+  </header>
+  <article class="prose"
+           {% if page.list_style %}data-list-style="{{ page.list_style }}"{% endif %}>
+    {{ body }}
+  </article>
+</div>

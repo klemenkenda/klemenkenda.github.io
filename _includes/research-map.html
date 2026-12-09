@@ -1,0 +1,18 @@
+<figure class="field-map" aria-labelledby="field-map-caption">
+  <div class="field-map__grid">
+    <div class="field-map__hub">
+      <span class="field-map__hub-label">Core focus</span>
+      <span class="field-map__hub-title">Machine learning on streaming, heterogeneous data</span>
+    </div>
+    {%- for t in site.data.themes -%}
+    <a class="field-map__node field-map__node--{{ forloop.index }}" href="{{ t.link | relative_url }}">
+      <span class="field-map__num">{{ forloop.index | prepend: '0' }}</span>
+      <span class="field-map__title">{{ t.title }}</span>
+      {%- if t.topics -%}
+      <span class="field-map__topics">{{ t.topics | join: ' · ' }}</span>
+      {%- endif -%}
+    </a>
+    {%- endfor -%}
+  </div>
+  <figcaption id="field-map-caption">Fields of interest. Select a field to jump to it.</figcaption>
+</figure>

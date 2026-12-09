@@ -1,0 +1,18 @@
+# Research themes shown on the home and research pages.
+# `topics` feed the field map at the top of /research/.
+- title: Streaming data and IoT
+  text: Cleaning, synchronising and fusing heterogeneous sensor streams so that models can learn from them in real time.
+  link: /research/#streaming-data-and-iot
+  topics: [Sensor data cleaning, Real-time stream fusion, IoT pre-processing]
+- title: Forecasting for water and energy
+  text: Groundwater levels, water demand and electricity load, from statistical models to incremental learning.
+  link: /research/#forecasting-for-water-and-energy
+  topics: [Groundwater levels, Water demand, Energy and electricity load]
+- title: Earth observation
+  text: Feature selection and stream learning on satellite data.
+  link: /research/#earth-observation
+  topics: [Satellite data, Feature selection, Stream learning]
+- title: Human-centred industrial AI
+  text: Active learning, knowledge graphs, language models and explanations for decision support in manufacturing.
+  link: /research/#human-centred-industrial-ai
+  topics: [Cognitive digital twins, Explainable AI, Knowledge graphs and LLMs]

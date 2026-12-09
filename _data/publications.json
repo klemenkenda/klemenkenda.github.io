@@ -1,0 +1,2708 @@
+{
+ "publications": [
+  {
+   "id": "Uku2026SECOM",
+   "type": "inproceedings",
+   "authors": [
+    "Sidorela Uku",
+    "Klemen Kenda"
+   ],
+   "title": "Comparative Analysis of Feature Selection and Imbalance Handling for Semiconductor Defect Detection on the SECOM Dataset",
+   "year": 2026,
+   "booktitle": "SiKDD 2026, Information Society",
+   "doi": "10.70314/is.2026.sikdd.125",
+   "url": "https://aile3.ijs.si/dunja/SiKDD2026/Papers/IS_2026_paper__125.pdf",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://aile3.ijs.si/dunja/SiKDD2026/Papers/IS_2026_paper__125.pdf"
+   ],
+   "category": "conference"
+  },
+  {
+   "id": "Klancic2026PseudoLabeling",
+   "type": "inproceedings",
+   "authors": [
+    "Rok Klančič",
+    "Klemen Kenda"
+   ],
+   "title": "Comparing Pseudo-Labeling Criteria for Active Learning on a Service-Desk Dataset",
+   "year": 2026,
+   "booktitle": "SiKDD 2026, Information Society",
+   "doi": "10.70314/is.2026.sikdd.117",
+   "url": "https://aile3.ijs.si/dunja/SiKDD2026/Papers/IS_2026_paper__117.pdf",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://aile3.ijs.si/dunja/SiKDD2026/Papers/IS_2026_paper__117.pdf"
+   ],
+   "category": "conference"
+  },
+  {
+   "id": "Jersek2026Feedback",
+   "type": "inproceedings",
+   "authors": [
+    "Domen Jeršek",
+    "Blaž Kažič",
+    "Klemen Kenda"
+   ],
+   "title": "Exploring Feedback-Aware Retrieval for IT Support First-Reply Generation",
+   "year": 2026,
+   "booktitle": "SiKDD 2026, Information Society",
+   "doi": "10.70314/is.2026.sikdd.96",
+   "url": "https://aile3.ijs.si/dunja/SiKDD2026/Papers/IS_2026_paper__96.pdf",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://aile3.ijs.si/dunja/SiKDD2026/Papers/IS_2026_paper__96.pdf"
+   ],
+   "category": "conference"
+  },
+  {
+   "id": "Leskovec2026PowerGrid",
+   "type": "inproceedings",
+   "authors": [
+    "Gašper Leskovec",
+    "Costas Mylonas",
+    "Klemen Kenda"
+   ],
+   "title": "Operationalising Active Learning for Power Grid Security Assessment: A Human-in-the-Loop Retraining Service for a Digital Twin Platform",
+   "year": 2026,
+   "booktitle": "SiKDD 2026, Information Society",
+   "doi": "10.70314/is.2026.sikdd.108",
+   "url": "https://aile3.ijs.si/dunja/SiKDD2026/Papers/IS_2026_paper__108.pdf",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://aile3.ijs.si/dunja/SiKDD2026/Papers/IS_2026_paper__108.pdf"
+   ],
+   "category": "conference"
+  },
+  {
+   "id": "Leskovec2025Active",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Gašper Leskovec",
+    "Costas Mylonas",
+    "Klemen Kenda"
+   ],
+   "title": "Active learning for power grid assessment: reducing simulation cost with informative sampling",
+   "year": 2025,
+   "booktitle": "SiKDD 2025, Information Society",
+   "pages": "77--81",
+   "url": "https://is.ijs.si/wp-content/uploads/2025/11/IS2025_Volume-C.pdf",
+   "cobiss": "258021379",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/258021379"
+   ]
+  },
+  {
+   "id": "Jersek2025Automated",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Domen Jeršek",
+    "Rok Klančič",
+    "Klemen Kenda",
+    "Matteo Frattini"
+   ],
+   "title": "Automated first-reply generation for IT support tickets using retrieval-augmented generation and multi-modal response synthesis",
+   "year": 2025,
+   "booktitle": "SiKDD 2025, Information Society",
+   "pages": "49--52",
+   "url": "https://is.ijs.si/wp-content/uploads/2025/11/IS2025_Volume-C.pdf",
+   "cobiss": "257855747",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/257855747"
+   ]
+  },
+  {
+   "id": "Sucic2025Overview",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Boris Sučić",
+    "Dunja Mladenić",
+    "Edvard Košnjek",
+    "Fouad Al-Mansour",
+    "Klemen Kenda",
+    "Peter Keše",
+    "Luka Tavčar",
+    "Marko Kovač",
+    "Marko Pečkaj"
+   ],
+   "title": "Overview of AI-based tools in the construction sector: innovative technologies supporting circular building",
+   "year": 2025,
+   "project": "AI in construction",
+   "url": "https://www.ita-slo.eu/sites/default/files/media/document/WP13_innovation_E.pdf",
+   "note": "Project report",
+   "cobiss": "282955523",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/282955523"
+   ]
+  },
+  {
+   "id": "Forcolin2025Plooto",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Margherita Forcolin",
+    "Klemen Kenda",
+    "Rok Cek"
+   ],
+   "title": "Plooto complete suite of services v2: Deliverable D2.4: WP2: Supply chain DT modelling and operation",
+   "year": 2025,
+   "project": "Plooto",
+   "note": "Project deliverable",
+   "cobiss": "276628995",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/276628995"
+   ]
+  },
+  {
+   "id": "Sucic2025Pregled",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Boris Sučić",
+    "Dunja Mladenić",
+    "Edvard Košnjek",
+    "Fouad Al-Mansour",
+    "Klemen Kenda",
+    "Peter Keše",
+    "Luka Tavčar",
+    "Marko Kovač",
+    "Marko Pečkaj"
+   ],
+   "title": "Pregled orodij na osnovi umetne inteligence v gradbenem sektorju: inovativne tehnologije, ki podpirajo krožno gradnjo",
+   "year": 2025,
+   "project": "AI in construction",
+   "url": "https://www.ozs.si/datoteke/ozs/javna%20pooblastila/Ana%20Dragicevic/Circular%20building/WP13_innovation_S.pdf",
+   "note": "Project report",
+   "cobiss": "282963971",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/282963971"
+   ]
+  },
+  {
+   "id": "Cek2025Product",
+   "type": "inproceedings",
+   "category": "abstract",
+   "authors": [
+    "Rok Cek",
+    "Klemen Kenda"
+   ],
+   "title": "Product Quality Explorer - determining product quality based on the digital product passport",
+   "year": 2025,
+   "booktitle": "17th Jožef Stefan International Postgraduate School Students' Conference",
+   "pages": "33",
+   "url": "http://ipssc.mps.si/auxiliary_material/IPSSC25%20BoA.pdf",
+   "note": "Published abstract",
+   "cobiss": "247360771",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/247360771"
+   ]
+  },
+  {
+   "id": "Debeljak2025Sequencing",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Žiga Debeljak",
+    "Dunja Mladenić",
+    "Klemen Kenda"
+   ],
+   "title": "Sequencing news articles with large language models within enterprise risk management context",
+   "year": 2025,
+   "booktitle": "SiKDD 2025, Information Society",
+   "pages": "57--60",
+   "url": "https://is.ijs.si/wp-content/uploads/2025/11/IS2025_Volume-C.pdf",
+   "cobiss": "257948419",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/257948419"
+   ]
+  },
+  {
+   "id": "Cek2025Supporting",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Rok Cek",
+    "Oleksandra Topal",
+    "Linda Leonardi",
+    "Margherita Forcolin",
+    "Klemen Kenda"
+   ],
+   "title": "Supporting material reuse in drone production",
+   "year": 2025,
+   "booktitle": "SiKDD 2025, Information Society",
+   "pages": "82--85",
+   "url": "https://is.ijs.si/wp-content/uploads/2025/11/IS2025_Volume-C.pdf",
+   "cobiss": "257488387",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/257488387"
+   ]
+  },
+  {
+   "id": "Hosseini2025Temporal",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Seyed Iman Hosseini",
+    "Klemen Kenda",
+    "Dunja Mladenić"
+   ],
+   "title": "Temporal dynamics and causal feature integration for predictive maintenance in manufacturing systems: a causality-informed framework",
+   "year": 2025,
+   "booktitle": "SiKDD 2025, Information Society",
+   "pages": "86--89",
+   "url": "https://is.ijs.si/wp-content/uploads/2025/11/IS2025_Volume-C.pdf",
+   "cobiss": "258039555",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/258039555"
+   ]
+  },
+  {
+   "id": "Klancic2024Comparative",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Rok Klančič",
+    "Klemen Kenda"
+   ],
+   "title": "Comparative analysis of machine learning models for groundwater level forecasting: the impact of contextual data",
+   "year": 2024,
+   "booktitle": "SiKDD 2024, Information Society",
+   "pages": "11--14",
+   "url": "http://library.ijs.si/Stacks/Proceedings/InformationSociety/2024/IS2024_Volume-C.pdf",
+   "cobiss": "216086531",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/216086531"
+   ]
+  },
+  {
+   "id": "Makridis2024Data",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Georgios Makridis",
+    "Klemen Kenda",
+    "Jože Martin Rožanec",
+    "Mateja Škraba"
+   ],
+   "title": "Data Management Plan V1: D1.2",
+   "year": 2024,
+   "note": "Project deliverable",
+   "cobiss": "229321731",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229321731"
+   ]
+  },
+  {
+   "id": "Kholmska2024Ontology",
+   "type": "inproceedings",
+   "authors": [
+    "Ganna Kholmska",
+    "Klemen Kenda",
+    "Jože Rožanec"
+   ],
+   "title": "Enhancing Ontology Engineering with LLMs: From Search to Active Learning Extensions",
+   "year": 2024,
+   "booktitle": "SiKDD 2024, Information Society",
+   "url": "https://is.ijs.si/wp-content/uploads/2024/09/IS2024_-_SIKDD_2024_paper_28.pdf",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://is.ijs.si/wp-content/uploads/2024/09/IS2024_-_SIKDD_2024_paper_28.pdf"
+   ],
+   "cobiss": "216270083",
+   "category": "conference"
+  },
+  {
+   "id": "Lounis2024Impact",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Stavros Lounis",
+    "Klemen Kenda",
+    "Iztok Renčelj"
+   ],
+   "title": "Impact assessment methodology: Deliverable D4.1: WP4: Circular Process Industries Demonstration",
+   "year": 2024,
+   "note": "Project deliverable",
+   "cobiss": "229353475",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229353475"
+   ]
+  },
+  {
+   "id": "Hocevar2024IndustrialQueries",
+   "type": "inproceedings",
+   "authors": [
+    "Domen Hočevar",
+    "Klemen Kenda"
+   ],
+   "title": "Integrating Knowledge Graphs and Large Language Models for Querying in an Industrial Environment",
+   "year": 2024,
+   "booktitle": "SiKDD 2024, Information Society",
+   "doi": "10.70314/is.2024.sikdd.5",
+   "url": "https://aile3.ijs.si/dunja/SiKDD2024/Papers/IS2024_-_SIKDD_2024_paper_5.pdf",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://aile3.ijs.si/dunja/SiKDD2024/Papers/IS2024_-_SIKDD_2024_paper_5.pdf"
+   ],
+   "cobiss": "216079107",
+   "category": "conference"
+  },
+  {
+   "id": "Kenda2024Introduction",
+   "type": "misc",
+   "category": "talk",
+   "authors": [
+    "Klemen Kenda"
+   ],
+   "title": "Introduction to data-driven techniques for manufacturing",
+   "year": 2024,
+   "howpublished": "Presented at APRIORI training event on data-driven techniques for manufacturing, Ljubljana, October 24, 2024",
+   "note": "Invited lecture without proceedings",
+   "cobiss": "213750019",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/213750019"
+   ]
+  },
+  {
+   "id": "Gillani2024KnowledgeGraph",
+   "type": "inproceedings",
+   "authors": [
+    "Khasa Gillani",
+    "Erik Novak",
+    "Klemen Kenda",
+    "Dunja Mladenić"
+   ],
+   "title": "Knowledge graph Extraction from Textual data using LLM",
+   "year": 2024,
+   "booktitle": "SiKDD 2024, Information Society",
+   "doi": "10.70314/is.2024.sikdd.15",
+   "url": "https://is.ijs.si/wp-content/uploads/2024/10/IS2024_-_SIKDD_2024_paper_15-1.pdf",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://is.ijs.si/wp-content/uploads/2024/10/IS2024_-_SIKDD_2024_paper_15-1.pdf"
+   ],
+   "cobiss": "216114691",
+   "category": "conference"
+  },
+  {
+   "id": "Forcolin2024Plooto",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Margherita Forcolin",
+    "Klemen Kenda"
+   ],
+   "title": "Plooto complete suite of services v1: Deliverable D2.3: WP2: Supply chain DT modelling and operation",
+   "year": 2024,
+   "project": "Plooto",
+   "note": "Project deliverable",
+   "cobiss": "229349891",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229349891"
+   ]
+  },
+  {
+   "id": "Kenda2024PhD",
+   "type": "phdthesis",
+   "authors": [
+    "Klemen Kenda"
+   ],
+   "title": "Pre-processing of heterogeneous data streams for Internet of Things applications",
+   "year": 2024,
+   "school": "Jožef Stefan International Postgraduate School",
+   "url": "https://www.mps.si/en/repozitorij-rezultati/?keywords=machine+learning+models",
+   "note": "Supervisor: Dunja Mladenić. Defence announced for 23 May 2024.",
+   "sources": [
+    "https://www.mps.si/en/repozitorij-rezultati/?keywords=machine+learning+models",
+    "https://www.mps.si/en/o-nas/aktualno/zagovor-doktorske-disertacije-klemna-kende/"
+   ],
+   "verified_on": "2026-12-09",
+   "cobiss": "196965379",
+   "category": "thesis"
+  },
+  {
+   "id": "Marangoni2024Reference",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Luca Marangoni",
+    "Klemen Kenda",
+    "Mateja Škraba"
+   ],
+   "title": "Reference Architecture and Specifications V1: D2.3",
+   "year": 2024,
+   "note": "Project deliverable",
+   "cobiss": "229328131",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229328131"
+   ]
+  },
+  {
+   "id": "Pnevmatikakis2024Requirements",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Aristodemos Pnevmatikakis",
+    "Klemen Kenda",
+    "Jože Martin Rožanec",
+    "Mateja Škraba"
+   ],
+   "title": "Requirements analysis, reference scenarios, applicable standards, and regulations V1: D2.1",
+   "year": 2024,
+   "note": "Project deliverable",
+   "cobiss": "229326083",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229326083"
+   ]
+  },
+  {
+   "id": "Rozanec2023Active",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Jože Martin Rožanec",
+    "Klemen Kenda",
+    "Patrik Zajec",
+    "Inna Novalija",
+    "Rubén Alonso"
+   ],
+   "title": "Active learning systems and techniques final version",
+   "year": 2023,
+   "note": "Project deliverable",
+   "cobiss": "229367811",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229367811"
+   ]
+  },
+  {
+   "id": "Gkonos2023Cris",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Antonis Gkonos",
+    "Klemen Kenda",
+    "Olga Serifi"
+   ],
+   "title": "CRIS Requirements and specifications V1: Deliverable 1.5: WP1: Digital circular value chain framework",
+   "year": 2023,
+   "project": "Plooto",
+   "note": "Project deliverable",
+   "cobiss": "229340675",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229340675"
+   ]
+  },
+  {
+   "id": "Kenda2023Water",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda",
+    "Matej Posinković",
+    "João Pita Costa",
+    "Matic Erznožnik",
+    "Alenka Guček"
+   ],
+   "title": "D5.6 – Water Demand Prediction Toolkit – Final: NAIADES: a holistic water ecosystem for digitisation of urban water sector SC5-11-2018",
+   "year": 2023,
+   "project": "NAIADES",
+   "note": "Project report",
+   "cobiss": "177002499",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/177002499"
+   ]
+  },
+  {
+   "id": "Lu2023Factlog",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Jinzhi Lu",
+    "Dimitris Kiritsis",
+    "Aljaž Košmerlj",
+    "Jože Martin Rožanec",
+    "Klemen Kenda"
+   ],
+   "title": "FACTLOG: energy-aware factory analytics for process industries. Deliverable D4.2, Knowledge graph modelling",
+   "year": 2023,
+   "project": "FACTLOG",
+   "note": "Project report",
+   "cobiss": "229604099",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229604099"
+   ]
+  },
+  {
+   "id": "Krmc2023Factlog",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Johannes J. Krmc",
+    "Ervin Pfeifer",
+    "Mitja Jermol",
+    "Aljaž Košmerlj",
+    "Maja Škrjanc",
+    "Klemen Kenda",
+    "Malek Ghrairi"
+   ],
+   "title": "FACTLOG: energy-aware factory analytics for process industries. Deliverable D7.5, Validation and impact assessment V1",
+   "year": 2023,
+   "project": "FACTLOG",
+   "note": "Project report",
+   "cobiss": "229612291",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229612291"
+   ]
+  },
+  {
+   "id": "Rozanec2023HumanCentric",
+   "type": "article",
+   "authors": [
+    "Jože M. Rožanec",
+    "Inna Novalija",
+    "Patrik Zajec",
+    "Klemen Kenda",
+    "Hooman Tavakoli Ghinani",
+    "Sungho Suh",
+    "Sizhen Bian",
+    "Entso Veliou",
+    "Dimitrios Papamartzivanos",
+    "Thanassis Giannetsos",
+    "Sofia Anna Menesidou",
+    "Ruben Alonso",
+    "Nino Cauli",
+    "Antonello Meloni",
+    "Diego Reforgiato Recupero",
+    "Dimosthenis Kyriazis",
+    "Georgios Sofianidis",
+    "Spyros Theodoropoulos",
+    "Blaž Fortuna",
+    "Dunja Mladenić",
+    "John Soldatos"
+   ],
+   "title": "Human-centric artificial intelligence architecture for industry 5.0 applications",
+   "year": 2023,
+   "journal": "International Journal of Production Research",
+   "volume": "61",
+   "number": "20",
+   "pages": "6847--6872",
+   "doi": "10.1080/00207543.2022.2138611",
+   "url": "https://www.tandfonline.com/doi/full/10.1080/00207543.2022.2138611",
+   "note": "First published online in 2022; journal issue 2023. Author list includes Sizhen Bian, added by the 2025 correction.",
+   "sources": [
+    "https://www.tandfonline.com/doi/full/10.1080/00207543.2022.2138611",
+    "https://doi.org/10.1080/00207543.2025.2556520"
+   ],
+   "verified_on": "2026-12-09",
+   "cobiss": "128716803",
+   "category": "journal"
+  },
+  {
+   "id": "Zajec2022Active",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Patrik Zajec",
+    "Jože Martin Rožanec",
+    "Klemen Kenda",
+    "Inna Novalija",
+    "Rubén Alonso"
+   ],
+   "title": "Active Learning Systems and Techniques Initial Version",
+   "year": 2022,
+   "note": "Project deliverable",
+   "cobiss": "229366019",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229366019"
+   ]
+  },
+  {
+   "id": "Eirinakis2022CognitiveTwins",
+   "type": "article",
+   "authors": [
+    "Pavlos Eirinakis",
+    "Stavros Lounis",
+    "Stathis Plitsos",
+    "George Arampatzis",
+    "Kostas Kalaboukas",
+    "Klemen Kenda",
+    "Jinzhi Lu",
+    "Jože M. Rožanec",
+    "Nenad Stojanovic"
+   ],
+   "title": "Cognitive Digital Twins for Resilience in Production: A Conceptual Framework",
+   "year": 2022,
+   "journal": "Information",
+   "volume": "13",
+   "number": "1",
+   "eid": "33",
+   "doi": "10.3390/info13010033",
+   "url": "https://www.mdpi.com/2078-2489/13/1/33",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://www.mdpi.com/2078-2489/13/1/33"
+   ],
+   "category": "journal"
+  },
+  {
+   "id": "Kenda2022WaterArchitecture",
+   "type": "article",
+   "authors": [
+    "Klemen Kenda",
+    "Nikolaos Mellios",
+    "Matej Senožetnik",
+    "Petra Pergar"
+   ],
+   "title": "Computer Architectures for Incremental Learning in Water Management",
+   "year": 2022,
+   "journal": "Sustainability",
+   "volume": "14",
+   "number": "5",
+   "eid": "2886",
+   "doi": "10.3390/su14052886",
+   "url": "https://www.mdpi.com/2071-1050/14/5/2886",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://www.mdpi.com/2071-1050/14/5/2886"
+   ],
+   "cobiss": "105346563",
+   "category": "journal"
+  },
+  {
+   "id": "Rozanec2022KnowledgeFragments",
+   "type": "article",
+   "authors": [
+    "Jože M. Rožanec",
+    "Elena Trajkova",
+    "Inna Novalija",
+    "Patrik Zajec",
+    "Klemen Kenda",
+    "Blaž Fortuna",
+    "Dunja Mladenić"
+   ],
+   "title": "Enriching Artificial Intelligence Explanations with Knowledge Fragments",
+   "year": 2022,
+   "journal": "Future Internet",
+   "volume": "14",
+   "number": "5",
+   "eid": "134",
+   "doi": "10.3390/fi14050134",
+   "url": "https://www.mdpi.com/1999-5903/14/5/134",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://www.mdpi.com/1999-5903/14/5/134"
+   ],
+   "cobiss": "140408579",
+   "category": "journal"
+  },
+  {
+   "id": "Kenda2022Online",
+   "type": "misc",
+   "category": "talk",
+   "authors": [
+    "Klemen Kenda"
+   ],
+   "title": "Online multi-target regression on water consumption data streams",
+   "year": 2022,
+   "howpublished": "Presented at the Ninth International Conference on Environmental Management, Engineering, Planning and Economics (CEMEPE 2022) and SECOTOX Conference, June 5-9, 2022, Mykonos Island, Greece",
+   "note": "Conference presentation without proceedings",
+   "cobiss": "110736643",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/110736643"
+   ]
+  },
+  {
+   "id": "Koprivec2022AML",
+   "type": "incollection",
+   "authors": [
+    "Filip Koprivec",
+    "Gregor Kržmanc",
+    "Maja Škrjanc",
+    "Klemen Kenda",
+    "Erik Novak"
+   ],
+   "title": "Screening Tool for Anti-money Laundering Supervision",
+   "year": 2022,
+   "booktitle": "Big Data and Artificial Intelligence in Digital Finance",
+   "publisher": "Springer",
+   "pages": "233--251",
+   "doi": "10.1007/978-3-030-94590-9_13",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-030-94590-9_13",
+   "note": "Book citation year 2022; published online 24 December 2021.",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://link.springer.com/chapter/10.1007/978-3-030-94590-9_13"
+   ],
+   "cobiss": "106564099",
+   "category": "chapter"
+  },
+  {
+   "id": "Petkovsek2021Anomaly",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Gal Petkovšek",
+    "Matic Erznožnik",
+    "Klemen Kenda"
+   ],
+   "title": "Anomaly detection on live water pressure data stream",
+   "year": 2021,
+   "booktitle": "SiKDD 2021, Information Society",
+   "pages": "53--56",
+   "url": "http://library.ijs.si/Stacks/Proceedings/InformationSociety/2021/IS2021_Volume_C.pdf",
+   "cobiss": "86370307",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/86370307"
+   ]
+  },
+  {
+   "id": "Costa2021Entropy",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Joao Costa",
+    "António Costa",
+    "Klemen Kenda",
+    "João Pita Costa"
+   ],
+   "title": "Entropy for time series forecasting",
+   "year": 2021,
+   "booktitle": "SiKDD 2021, Information Society",
+   "pages": "57--60",
+   "url": "http://library.ijs.si/Stacks/Proceedings/InformationSociety/2021/IS2021_Volume_C.pdf",
+   "cobiss": "86371075",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/86371075"
+   ]
+  },
+  {
+   "id": "Rozanec2021Explaining",
+   "type": "article",
+   "category": "journal",
+   "authors": [
+    "Jože Martin Rožanec",
+    "Elena Trajkova",
+    "Klemen Kenda",
+    "Blaž Fortuna",
+    "Dunja Mladenić"
+   ],
+   "title": "Explaining bad forecasts in global time series models",
+   "year": 2021,
+   "journal": "Applied Sciences",
+   "volume": "11",
+   "number": "19",
+   "pages": "9243--1",
+   "doi": "10.3390/app11199243",
+   "cobiss": "85587971",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/85587971"
+   ]
+  },
+  {
+   "id": "Kenda2021Factlog",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda",
+    "Jan Rupnik",
+    "Mario Karlovčec",
+    "Blaž Fortuna",
+    "Marko Grobelnik",
+    "Gal Petkovšek"
+   ],
+   "title": "FACTLOG: energy-aware factory analytics for process industries. Deliverable D2.3, Holistic model of uncertainty and causal relations",
+   "year": 2021,
+   "project": "FACTLOG",
+   "note": "Project report",
+   "cobiss": "229505539",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229505539"
+   ]
+  },
+  {
+   "id": "Kenda2021FactlogEnergy",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda",
+    "Aljaž Košmerlj",
+    "Viktor Jovanoski",
+    "Mario Karlovčec",
+    "Blaž Fortuna",
+    "Matic Erznožnik",
+    "Gal Petkovšek",
+    "Johannes J Krmc"
+   ],
+   "title": "FACTLOG: energy-aware factory analytics for process industries. Deliverable D2.4, Anomaly detection system",
+   "year": 2021,
+   "project": "FACTLOG",
+   "note": "Project report",
+   "cobiss": "229508867",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229508867"
+   ]
+  },
+  {
+   "id": "Kalaboukas2021Factlog",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Kostas Kalaboukas",
+    "Mariza Koukovini",
+    "Aziz Mousas",
+    "Jinzhi Lu",
+    "Aljaž Košmerlj",
+    "Klemen Kenda",
+    "Jože Martin Rožanec",
+    "Penny Kalpodimou"
+   ],
+   "title": "FACTLOG: energy-aware factory analytics for process industries. Deliverable D6.3, Integration guidelines (interim version)",
+   "year": 2021,
+   "project": "FACTLOG",
+   "note": "Project report",
+   "cobiss": "229610755",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229610755"
+   ]
+  },
+  {
+   "id": "Zajec2021Help",
+   "type": "article",
+   "category": "journal",
+   "authors": [
+    "Patrik Zajec",
+    "Jože Martin Rožanec",
+    "Elena Trajkova",
+    "Inna Novalija",
+    "Klemen Kenda",
+    "Blaž Fortuna",
+    "Dunja Mladenić"
+   ],
+   "title": "Help me learn! Architecture and strategies to combine recommendations and active learning in manufacturing",
+   "year": 2021,
+   "journal": "Information",
+   "volume": "12",
+   "number": "11",
+   "pages": "473--1",
+   "doi": "10.3390/info12110473",
+   "cobiss": "87582723",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/87582723"
+   ]
+  },
+  {
+   "id": "Rozanec2021KnowledgeModelling",
+   "type": "incollection",
+   "authors": [
+    "Jože M. Rožanec",
+    "Inna Novalija",
+    "Patrik Zajec",
+    "Klemen Kenda",
+    "Dunja Mladenić"
+   ],
+   "title": "Knowledge Modelling and Active Learning in Manufacturing",
+   "year": 2021,
+   "booktitle": "Trusted Artificial Intelligence in Manufacturing: A Review of the Emerging Wave of Ethical and Human Centric AI Technologies for Smart Production",
+   "url": "https://www.emerald.com/books/oa-edited-volume/19978/chapter/105067807/Knowledge-Modelling-and-Active-Learning-in",
+   "sources": [
+    "https://www.emerald.com/books/oa-edited-volume/19978/chapter/105067807/Knowledge-Modelling-and-Active-Learning-in",
+    "https://arxiv.org/abs/2107.02298"
+   ],
+   "note": "Chapter 3. Linked arXiv version is not counted as a separate publication.",
+   "verified_on": "2026-12-09",
+   "cobiss": "106949379",
+   "category": "chapter"
+  },
+  {
+   "id": "Kenda2021Naiades",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda"
+   ],
+   "title": "NAIADES: greening the economy in line with the sustainable development goals: project deliverable report. D5.2, Failure and leakage prediction engine - final: a holistic water ecosystem for digitisation of urban water sector: SC5-11-2018: digital solutions for water: linking the physical and digital world for water solutions",
+   "year": 2021,
+   "project": "NAIADES",
+   "note": "Project report",
+   "cobiss": "229366275",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229366275"
+   ]
+  },
+  {
+   "id": "Rozanec2021Stardom",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Jože Martin Rožanec",
+    "Patrik Zajec",
+    "Klemen Kenda",
+    "Inna Novalija",
+    "Blaž Fortuna",
+    "Dunja Mladenić"
+   ],
+   "title": "STARdom: An architecture for trusted and secure human-centered manufacturing systems",
+   "year": 2021,
+   "booktitle": "Advances in Production Management Systems (APMS 2021)",
+   "pages": "199--207",
+   "doi": "10.1007/978-3-030-85910-7_21",
+   "cobiss": "87617283",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/87617283"
+   ]
+  },
+  {
+   "id": "Kenda2021Holistic",
+   "type": "misc",
+   "category": "talk",
+   "authors": [
+    "Klemen Kenda",
+    "Gregor Petkovšek",
+    "Matej Erznožnik",
+    "Žan Stanonik",
+    "Jaka Škerl"
+   ],
+   "title": "Towards a holistic methodology for leakage prediction in water distribution network",
+   "year": 2021,
+   "howpublished": "Presented at Eighth International Conference on Environmental Management, Engineering, Planning and Economics (CEMEPE 2021) and SECOTOX Conference, July 20-24, 2021, Thessaloniki, Greece",
+   "note": "Conference presentation without proceedings",
+   "cobiss": "105444867",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/105444867"
+   ]
+  },
+  {
+   "id": "Rozanec2021Knowledge",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Jože Martin Rožanec",
+    "Patrik Zajec",
+    "Klemen Kenda",
+    "Inna Novalija",
+    "Blaž Fortuna",
+    "Dunja Mladenić"
+   ],
+   "title": "XAI-KG: knowledge graph to support xai and decision-making in manufacturing",
+   "year": 2021,
+   "booktitle": "CAiSE 2021 International Workshops",
+   "pages": "167--172",
+   "doi": "10.1007/978-3-030-79022-6_14",
+   "url": "https://link.springer.com/chapter/10.1007%2F978-3-030-79022-6_14",
+   "cobiss": "87606019",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/87606019"
+   ]
+  },
+  {
+   "id": "Cerin2020Amazon",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Matej Čerin",
+    "Klemen Kenda"
+   ],
+   "title": "Amazon forest fire detection with an active learning approach",
+   "year": 2020,
+   "booktitle": "SiKDD 2020, Information Society",
+   "pages": "69--72",
+   "url": "http://library.ijs.si/Stacks/Proceedings/InformationSociety/2020/IS2020_Volume_C%20-%20SiKDD.pdf",
+   "cobiss": "34523651",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/34523651"
+   ]
+  },
+  {
+   "id": "Novak2020Elens",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Erik Novak",
+    "Alexander Schultmeyer",
+    "Alexandra Ibragimova",
+    "Klemen Kenda"
+   ],
+   "title": "eLENS miner: Deliverable D4.5",
+   "year": 2020,
+   "project": "EnviroLENS",
+   "note": "Project deliverable",
+   "cobiss": "229317635",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229317635"
+   ]
+  },
+  {
+   "id": "Stojanovic2020Factlog",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Nenad Stojanović",
+    "Yiannis Mourtos",
+    "Georgios Zois",
+    "Aljaž Košmerlj",
+    "Jože Martin Rožanec",
+    "Klemen Kenda",
+    "Radu Popescu"
+   ],
+   "title": "FACTLOG: energy-aware factory analytics for process industries. Deliverable D1.2, Cognitive factory framework",
+   "year": 2020,
+   "project": "FACTLOG",
+   "note": "Project report",
+   "cobiss": "229490179",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229490179"
+   ]
+  },
+  {
+   "id": "Kosmerlj2020Factlog",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Aljaž Košmerlj",
+    "Klemen Kenda",
+    "Jože Martin Rožanec",
+    "Alin Popa"
+   ],
+   "title": "FACTLOG: energy-aware factory analytics for process industries. Deliverable D2.1, Analytics system requirements and design specification",
+   "year": 2020,
+   "project": "FACTLOG",
+   "note": "Project report",
+   "cobiss": "229501955",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229501955"
+   ]
+  },
+  {
+   "id": "Duzha2020Factlog",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Armend Duzha",
+    "Kostas Kalaboukas",
+    "Stavros Lounis",
+    "Jože Martin Rožanec",
+    "Klemen Kenda",
+    "Mitja Jermol",
+    "Aljaž Košmerlj",
+    "Johannes J. Krmc",
+    "Tiago Texeira"
+   ],
+   "title": "FACTLOG: energy-aware factory analytics for process industries. Deliverable D9.3, Initial data management plan",
+   "year": 2020,
+   "project": "FACTLOG",
+   "note": "Project report",
+   "cobiss": "229615619",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229615619"
+   ]
+  },
+  {
+   "id": "Koprivec2020FASTENER",
+   "type": "article",
+   "authors": [
+    "Filip Koprivec",
+    "Klemen Kenda",
+    "Beno Šircelj"
+   ],
+   "title": "FASTENER Feature Selection for Inference from Earth Observation Data",
+   "year": 2020,
+   "journal": "Entropy",
+   "volume": "22",
+   "number": "11",
+   "eid": "1198",
+   "doi": "10.3390/e22111198",
+   "url": "https://www.mdpi.com/1099-4300/22/11/1198",
+   "code": "https://github.com/JozefStefanInstitute/FASTENER",
+   "note": "Filip Koprivec and Klemen Kenda contributed equally.",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://www.mdpi.com/1099-4300/22/11/1198"
+   ],
+   "cobiss": "34001155",
+   "category": "journal"
+  },
+  {
+   "id": "Novak2020Knowledge",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Erik Novak",
+    "Živa Urbančič",
+    "Samo Kralj",
+    "Sara Brezec",
+    "Besher M. Massri",
+    "Klemen Kenda"
+   ],
+   "title": "Knowledge extraction components: Deliverable D4.4",
+   "year": 2020,
+   "note": "Project deliverable",
+   "cobiss": "229316355",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229316355"
+   ]
+  },
+  {
+   "id": "Cerin2020Naiades",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Matej Čerin",
+    "Klemen Kenda",
+    "Matej Posinković"
+   ],
+   "title": "NAIADES: greening the economy in line with the sustainable development goals: project deliverable report. D4.8, Monitoring water supply - mid-term: a holistic water ecosystem for digitisation of urban water sector: SC5-11-2018: digital solutions for water: linking the physical and digital world for water solutions",
+   "year": 2020,
+   "project": "NAIADES",
+   "note": "Project report",
+   "cobiss": "229363459",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229363459"
+   ]
+  },
+  {
+   "id": "Kenda2020Naiades",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda"
+   ],
+   "title": "NAIADES: greening the economy in line with the sustainable development goals: project deliverable report. D5.1, Failure and leakage prediction engine - mid-term: a holistic water ecosystem for digitisation of urban water sector: SC5-11-2018: digital solutions for water: linking the physical and digital world for water solutions",
+   "year": 2020,
+   "project": "NAIADES",
+   "note": "Project report",
+   "cobiss": "229364995",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229364995"
+   ]
+  },
+  {
+   "id": "Kenda2020NaiadesGreening",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda"
+   ],
+   "title": "NAIADES: greening the economy in line with the sustainable development goals: project deliverable report. D5.5, Water demand prediction toolkit - mid-term: a holistic water ecosystem for digitisation of urban water sector: SC5-11-2018: digital solutions for water: linking the physical and digital world for water solutions",
+   "year": 2020,
+   "project": "NAIADES",
+   "note": "Project report",
+   "cobiss": "229366531",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229366531"
+   ]
+  },
+  {
+   "id": "Kenda2020Stream",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda",
+    "Matej Čerin",
+    "Filip Koprivec",
+    "Mark Bogataj",
+    "Beno Šircelj"
+   ],
+   "title": "Stream-learning validation report",
+   "year": 2020,
+   "project": "PerceptiveSentinel",
+   "note": "Project report",
+   "cobiss": "27513603",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/27513603"
+   ]
+  },
+  {
+   "id": "Cimperman2020Streaming",
+   "type": "inproceedings",
+   "category": "abstract",
+   "authors": [
+    "Miha Cimperman",
+    "Klemen Kenda"
+   ],
+   "title": "Streaming data forecast analytics for industrial implementation",
+   "year": 2020,
+   "booktitle": "9th International Young Scientists Conference in Computational Science (YSC 2020)",
+   "url": "https://ysc.actcognitive.org/program/miha-cimperman-and-klemen-kenda-streaming-data-forecast-analytics-for-industrial-implementation",
+   "note": "Invited lecture, published abstract",
+   "cobiss": "28308995",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/28308995"
+   ]
+  },
+  {
+   "id": "Peternelj2020Usage",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Jože Peternelj",
+    "Beno Šircelj",
+    "Klemen Kenda"
+   ],
+   "title": "Usage of incremental learning in land-cover classification",
+   "year": 2020,
+   "booktitle": "SiKDD 2020, Information Society",
+   "pages": "57--60",
+   "url": "http://library.ijs.si/Stacks/Proceedings/InformationSociety/2020/IS2020_Volume_C%20-%20SiKDD.pdf",
+   "cobiss": "34517507",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/34517507"
+   ]
+  },
+  {
+   "id": "Kenda2020WaterPrediction",
+   "type": "article",
+   "authors": [
+    "Klemen Kenda",
+    "Jože Peternelj",
+    "Nikos Mellios",
+    "Dimitris Kofinas",
+    "Matej Čerin",
+    "Jože Rožanec"
+   ],
+   "title": "Usage of statistical modeling techniques in surface and groundwater level prediction",
+   "year": 2020,
+   "journal": "Journal of Water Supply: Research and Technology—AQUA",
+   "volume": "69",
+   "number": "3",
+   "pages": "248--265",
+   "doi": "10.2166/aqua.2020.143",
+   "url": "https://ailab.ijs.si/wp-content/uploads/2021/04/usage.pdf",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://ailab.ijs.si/wp-content/uploads/2021/04/usage.pdf"
+   ],
+   "cobiss": "33316647",
+   "category": "journal"
+  },
+  {
+   "id": "Kenda2019Data",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda",
+    "Matej Senožetnik",
+    "Dunja Mladenić",
+    "Filip Koprivec",
+    "Blaž Kažič",
+    "Erik Novak",
+    "Matej Čerin",
+    "Mark Bogataj",
+    "Anja Polajnar"
+   ],
+   "title": "Data analytics algorithms and tools. Deliverable 4.2, Water4Cities",
+   "year": 2019,
+   "project": "Water4Cities",
+   "note": "Project report",
+   "cobiss": "26026499",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/26026499"
+   ]
+  },
+  {
+   "id": "Kralj2019Document",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Samo Kralj",
+    "Živa Urbančič",
+    "Erik Novak",
+    "Klemen Kenda"
+   ],
+   "title": "Document embedding models on environmental legal documents",
+   "year": 2019,
+   "booktitle": "SiKDD 2019, Information Society",
+   "pages": "29--32",
+   "url": "http://library.ijs.si/Stacks/Proceedings/InformationSociety/2019/IS2019_Volume_C%20-%20SiKDD.pdf",
+   "cobiss": "32859175",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/32859175"
+   ]
+  },
+  {
+   "id": "Cerin2019Early",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Matej Čerin",
+    "Filip Koprivec",
+    "Klemen Kenda"
+   ],
+   "title": "Early land cover classification with Sentinel 2 satelliteimages and temperature data",
+   "year": 2019,
+   "booktitle": "SiKDD 2019, Information Society",
+   "pages": "45--48",
+   "url": "http://library.ijs.si/Stacks/Proceedings/InformationSociety/2019/IS2019_Volume_C%20-%20SiKDD.pdf",
+   "cobiss": "32861991",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/32861991"
+   ]
+  },
+  {
+   "id": "Kenda2019Elensminer",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda",
+    "Inna Novalija",
+    "Samo Kralj",
+    "Erik Novak",
+    "Jože Peternelj",
+    "Burcu Zobu",
+    "Kristin Meyer"
+   ],
+   "title": "eLENSMiner System Requirement Specification: Deliverable D4.1",
+   "year": 2019,
+   "project": "EnviroLENS",
+   "note": "Project deliverable",
+   "cobiss": "229266435",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229266435"
+   ]
+  },
+  {
+   "id": "Koprivec2019Feature",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Filip Koprivec",
+    "Jože Peternelj",
+    "Klemen Kenda"
+   ],
+   "title": "Feature selection in land-cover classification using EO-learn",
+   "year": 2019,
+   "booktitle": "SiKDD 2019, Information Society",
+   "pages": "37--40",
+   "url": "http://library.ijs.si/Stacks/Proceedings/InformationSociety/2019/IS2019_Volume_C%20-%20SiKDD.pdf",
+   "cobiss": "32861479",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/32861479"
+   ]
+  },
+  {
+   "id": "Cimperman2019Renoir",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Miha Cimperman",
+    "Klemen Kenda",
+    "Aljaž Košmerlj",
+    "Patrik Zajec",
+    "Dunja Mladenić",
+    "Marko Grobelnik",
+    "Luka Stopar",
+    "Erik Novak",
+    "Branko Kavšek"
+   ],
+   "title": "Renoir. D2.4, Probabilistic event prediction",
+   "year": 2019,
+   "project": "RENOIR",
+   "note": "Final research report",
+   "cobiss": "236439043",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/236439043"
+   ]
+  },
+  {
+   "id": "Massri2019Semantic",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Besher M. Massri",
+    "Sara Brezec",
+    "Erik Novak",
+    "Klemen Kenda"
+   ],
+   "title": "Semantic enrichment and analysis of legal domain documents",
+   "year": 2019,
+   "booktitle": "SiKDD 2019, Information Society",
+   "pages": "17--20",
+   "url": "http://library.ijs.si/Stacks/Proceedings/InformationSociety/2019/IS2019_Volume_C%20-%20SiKDD.pdf",
+   "cobiss": "32858407",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/32858407"
+   ]
+  },
+  {
+   "id": "Novak2019Semantics",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Erik Novak",
+    "Živa Urbančič",
+    "Samo Kralj",
+    "Sara Brezec",
+    "Besher M. Massri",
+    "Klemen Kenda"
+   ],
+   "title": "Semantics toolbox: Deliverable D4.3",
+   "year": 2019,
+   "note": "Project deliverable",
+   "cobiss": "229316099",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229316099"
+   ]
+  },
+  {
+   "id": "Koprivec2019Stream",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Filip Koprivec",
+    "Klemen Kenda",
+    "Matej Čerin",
+    "Mark Bogataj",
+    "Jože Peternelj"
+   ],
+   "title": "Stream mining models for earth observation",
+   "year": 2019,
+   "project": "PerceptiveSentinel",
+   "note": "Project report",
+   "cobiss": "27512323",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/27512323"
+   ]
+  },
+  {
+   "id": "Kenda2019StreamingFusion",
+   "type": "article",
+   "authors": [
+    "Klemen Kenda",
+    "Blaž Kažič",
+    "Erik Novak",
+    "Dunja Mladenić"
+   ],
+   "title": "Streaming Data Fusion for the Internet of Things",
+   "year": 2019,
+   "journal": "Sensors",
+   "volume": "19",
+   "number": "8",
+   "eid": "1955",
+   "doi": "10.3390/s19081955",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31027306/",
+   "code": "https://github.com/E3-JSI/iot-fusion",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/31027306/"
+   ],
+   "cobiss": "32326183",
+   "category": "journal"
+  },
+  {
+   "id": "Kenda2019Usage",
+   "type": "misc",
+   "category": "talk",
+   "authors": [
+    "Klemen Kenda",
+    "Jože Peternelj",
+    "Dimitris Kofinas",
+    "Nikos Mellios",
+    "Matej Senožetnik"
+   ],
+   "title": "Usage of incremental learning in the dynamic water systems",
+   "year": 2019,
+   "howpublished": "Presented at Seventh International Conference on Environmental Management, Engineering, Planning and Economics (CEMEPE 2019) and SECOTOX Conference, 19-24 2091, Mykonos islands",
+   "note": "Conference presentation without proceedings",
+   "cobiss": "32441895",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/32441895"
+   ]
+  },
+  {
+   "id": "Rizou2019Water",
+   "type": "misc",
+   "category": "talk",
+   "authors": [
+    "S. Rizou",
+    "Klemen Kenda",
+    "Matej Senožetnik",
+    "Panagiotis D. Ritsos",
+    "Sa'ad Mansoour",
+    "Dimitris Kofinas",
+    "Chrysaida Papadopoulou",
+    "Petra Pergar",
+    "Nikos Mellios"
+   ],
+   "title": "Water4Cities data collection, analysis and visualization tools supporting smart water management scenarios",
+   "year": 2019,
+   "howpublished": "Presented at Seventh International Conference on Environmental Management, Engineering, Planning and Economics (CEMEPE 2019) and SECOTOX Conference, 19-24 2091, Mykonos islands",
+   "note": "Conference presentation without proceedings",
+   "cobiss": "32442151",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/32442151"
+   ]
+  },
+  {
+   "id": "Kenda2018AutonomousCleaning",
+   "type": "article",
+   "authors": [
+    "Klemen Kenda",
+    "Dunja Mladenić"
+   ],
+   "title": "Autonomous Sensor Data Cleaning in Stream Mining Setting",
+   "year": 2018,
+   "journal": "Business Systems Research",
+   "volume": "9",
+   "number": "2",
+   "pages": "69--79",
+   "doi": "10.2478/bsrj-2018-0020",
+   "url": "https://hrcak.srce.hr/en/clanak/299521",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://hrcak.srce.hr/en/clanak/299521"
+   ],
+   "cobiss": "31531815",
+   "category": "journal"
+  },
+  {
+   "id": "Koprivec2018Crop",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Filip Koprivec",
+    "Matej Čerin",
+    "Klemen Kenda"
+   ],
+   "title": "Crop classification using PerceptiveSentinel",
+   "year": 2018,
+   "booktitle": "SiKDD 2018, Information Society",
+   "pages": "37--40",
+   "url": "http://library.ijs.si/Stacks/Proceedings/InformationSociety/2019/IS2019_Volume_C%20-%20SiKDD.pdf",
+   "cobiss": "31887399",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/31887399"
+   ]
+  },
+  {
+   "id": "Aleksandrov2018Democratising",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Matej Aleksandrov",
+    "Matej Batič",
+    "Miha Kadunc",
+    "Grega Milčinski",
+    "Rok Močnik",
+    "Devis Peressuti",
+    "Blaž Sovdat",
+    "Anže Zupanc",
+    "Klemen Kenda"
+   ],
+   "title": "Democratising earth observation big data with eo-learn: application to water-level monitoring",
+   "year": 2018,
+   "booktitle": "KDD 2018 Project Showcase Track, London",
+   "url": "https://www.kdd.org/kdd2018/files/project-showcase/KDD18_paper_1745.pdf",
+   "cobiss": "28974083",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/28974083"
+   ]
+  },
+  {
+   "id": "Kenda2018Groundwater",
+   "type": "inproceedings",
+   "authors": [
+    "Klemen Kenda",
+    "Matej Čerin",
+    "Mark Bogataj",
+    "Matej Senožetnik",
+    "Kristina Klemen",
+    "Petra Pergar",
+    "Chrysi Laspidou",
+    "Dunja Mladenić"
+   ],
+   "title": "Groundwater Modeling with Machine Learning Techniques: Ljubljana polje Aquifer",
+   "year": 2018,
+   "booktitle": "Proceedings (EWaS3 2018)",
+   "volume": "2",
+   "number": "11",
+   "eid": "697",
+   "doi": "10.3390/proceedings2110697",
+   "url": "https://doi.org/10.3390/proceedings2110697",
+   "sources": [
+    "https://doi.org/10.3390/proceedings2110697",
+    "https://cordis.europa.eu/project/id/734409/results"
+   ],
+   "verified_on": "2026-12-09",
+   "cobiss": "31527463",
+   "category": "conference"
+  },
+  {
+   "id": "Kenda2018Heterogeneous",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda",
+    "Blaž Kažič",
+    "Matej Čerin",
+    "Filip Koprivec",
+    "Mark Bogataj",
+    "Dunja Mladenić",
+    "Hugo Fournier",
+    "François de Vielleville"
+   ],
+   "title": "Heterogeneous data preprocessing for stream mining",
+   "year": 2018,
+   "project": "PerceptiveSentinel",
+   "note": "Project report",
+   "cobiss": "27508227",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/27508227"
+   ]
+  },
+  {
+   "id": "Senozetnik2018Middleware",
+   "type": "inproceedings",
+   "authors": [
+    "Matej Senožetnik",
+    "Zala Herga",
+    "Tine Šubic",
+    "Luka Bradeško",
+    "Klemen Kenda",
+    "Kristina Klemen",
+    "Petra Pergar",
+    "Dunja Mladenić"
+   ],
+   "title": "IoT Middleware for Water Management",
+   "year": 2018,
+   "booktitle": "Proceedings (EWaS3 2018)",
+   "volume": "2",
+   "number": "11",
+   "eid": "696",
+   "doi": "10.3390/proceedings2110696",
+   "url": "https://doi.org/10.3390/proceedings2110696",
+   "sources": [
+    "https://doi.org/10.3390/proceedings2110696",
+    "https://cordis.europa.eu/project/id/734409/results"
+   ],
+   "verified_on": "2026-12-09",
+   "cobiss": "31527207",
+   "category": "conference"
+  },
+  {
+   "id": "Kazic2018Load",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Blaž Kažič",
+    "Klemen Kenda",
+    "Dunja Mladenić"
+   ],
+   "title": "Load forecasting for smart electricity distribution in SUNSEED project",
+   "year": 2018,
+   "booktitle": "KDD 2018 Project Showcase Track, London",
+   "url": "https://www.kdd.org/kdd2018/files/project-showcase/KDD18_paper_1803.pdf",
+   "cobiss": "28975619",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/28975619"
+   ]
+  },
+  {
+   "id": "Kazic2018LoadForecasting",
+   "type": "misc",
+   "category": "talk",
+   "authors": [
+    "Blaž Kažič",
+    "Klemen Kenda",
+    "Dunja Mladenić",
+    "Urban Kuhar",
+    "Aleš Švigelj"
+   ],
+   "title": "Load forecasting for smart electricity distribution in Sunseed project",
+   "year": 2018,
+   "howpublished": "Presented at 24th ACM SIGKDD Conference on Knowledge Discovery and Data Mining, 19-23 August 2018, London, UK",
+   "note": "Conference presentation without proceedings",
+   "cobiss": "31695399",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/31695399"
+   ]
+  },
+  {
+   "id": "Kenda2018MissingValues",
+   "type": "inproceedings",
+   "authors": [
+    "Klemen Kenda",
+    "Filip Koprivec",
+    "Dunja Mladenić"
+   ],
+   "title": "Optimal Missing Value Estimation Algorithm for Groundwater Levels",
+   "year": 2018,
+   "booktitle": "Proceedings (EWaS3 2018)",
+   "volume": "2",
+   "number": "11",
+   "eid": "698",
+   "doi": "10.3390/proceedings2110698",
+   "url": "https://doi.org/10.3390/proceedings2110698",
+   "sources": [
+    "https://doi.org/10.3390/proceedings2110698",
+    "https://cordis.europa.eu/project/id/734409/results"
+   ],
+   "verified_on": "2026-12-09",
+   "cobiss": "32102439",
+   "category": "conference"
+  },
+  {
+   "id": "Kenda2018Smart",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Klemen Kenda",
+    "Dimitris Kofinas",
+    "Stamatia Rizou",
+    "Panagiotis D. Ritsos",
+    "Chrysi Laspidou",
+    "Nikos Mellios",
+    "Matej Senožetnik"
+   ],
+   "title": "Smart water management for cities",
+   "year": 2018,
+   "booktitle": "Fragile Earth Workshop, KDD 2018, London",
+   "url": "https://ai4good.org/kdd-2018-workshop/",
+   "cobiss": "31722791",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/31722791"
+   ]
+  },
+  {
+   "id": "Kenda2018Stream",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda",
+    "Blaž Kažič",
+    "Matej Čerin",
+    "Filip Koprivec",
+    "Mark Bogataj",
+    "Dunja Mladenić"
+   ],
+   "title": "Stream learning baseline document",
+   "year": 2018,
+   "project": "PerceptiveSentinel",
+   "note": "Project report",
+   "cobiss": "27503619",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/27503619"
+   ]
+  },
+  {
+   "id": "Rizou2018Technical",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Stamatia Rizou",
+    "Panagiotis D. Ritsos",
+    "Dimitris Kofinas",
+    "Petra Pergar",
+    "Kostas Ramantas",
+    "Matej Senožetnik",
+    "Klemen Kenda"
+   ],
+   "title": "Technical specifications and system architecture. D2.3, Water4Cities",
+   "year": 2018,
+   "project": "Water4Cities",
+   "note": "Project report",
+   "cobiss": "26027779",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/26027779"
+   ]
+  },
+  {
+   "id": "Rizou2018Water4Cities",
+   "type": "inproceedings",
+   "authors": [
+    "Stamatia Rizou",
+    "Klemen Kenda",
+    "Dimitris Kofinas",
+    "Nikos Mellios",
+    "Petra Pergar",
+    "Panagiotis D. Ritsos",
+    "John Vardakas",
+    "Kostas Kalaboukas",
+    "Chrysi Laspidou",
+    "Matej Senožetnik",
+    "Alexandra Spyropoulou"
+   ],
+   "title": "Water4Cities: An ICT Platform Enabling Holistic Surface Water and Groundwater Management for Sustainable Cities",
+   "year": 2018,
+   "booktitle": "Proceedings (EWaS3 2018)",
+   "volume": "2",
+   "number": "11",
+   "eid": "695",
+   "doi": "10.3390/proceedings2110695",
+   "url": "https://doi.org/10.3390/proceedings2110695",
+   "sources": [
+    "https://doi.org/10.3390/proceedings2110695",
+    "https://cordis.europa.eu/project/id/734409/results"
+   ],
+   "verified_on": "2026-12-09",
+   "category": "conference"
+  },
+  {
+   "id": "Kenda2017Autonomous",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Klemen Kenda",
+    "Dunja Mladenić"
+   ],
+   "title": "Autonomous on-line outlier detection framework for streaming sensor data",
+   "year": 2017,
+   "booktitle": "SOR '17 proceedings",
+   "pages": "103--113",
+   "cobiss": "30992167",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/30992167"
+   ]
+  },
+  {
+   "id": "Kenda2017Usage",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Klemen Kenda",
+    "Dunja Mladenić"
+   ],
+   "title": "Usage of SVM for a triggering mechanism for higgs boson detection",
+   "year": 2017,
+   "booktitle": "Information Society IS 2017, volume C",
+   "url": "https://is.ijs.si/archive/proceedings/2017/files/Zbornik%20-%20C.pdf",
+   "cobiss": "30871079",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/30871079"
+   ]
+  },
+  {
+   "id": "Kenda2016Smart",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda",
+    "Blaž Kažič",
+    "Kemal Alič",
+    "Aleš Švigelj",
+    "Peter Zidar",
+    "Jurij Jurše"
+   ],
+   "title": "Smart grid forecasting algorithms and mechanisms prototype: prototype: delivery number D4.2.2",
+   "year": 2016,
+   "note": "Project report",
+   "cobiss": "29814823",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/29814823"
+   ],
+   "project": "SUNSEED"
+  },
+  {
+   "id": "Kazic2016Smart",
+   "type": "misc",
+   "category": "talk",
+   "authors": [
+    "Blaž Kažič",
+    "Maja Škrjanc",
+    "Primož Škraba",
+    "Klemen Kenda",
+    "Dunja Mladenić",
+    "Urban Kuhar",
+    "Kemal Alič",
+    "Roman Novak",
+    "Aleš Švigelj",
+    "Jurij Jurše"
+   ],
+   "title": "Smart meter consumption prediction for the distributin grid observability analysis",
+   "year": 2016,
+   "howpublished": "Presented at Workshop on Smart grid Observability and Control, 8 March 2016, The Hague, The Netherlands",
+   "note": "Conference presentation without proceedings",
+   "cobiss": "29357607",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/29357607"
+   ]
+  },
+  {
+   "id": "Kenda2016Uporaba",
+   "type": "thesis",
+   "category": "thesis",
+   "authors": [
+    "Klemen Kenda"
+   ],
+   "title": "Uporaba metod strojnega učenja pri analizi podatkov, zajetih z detektorjem ATLAS: diplomsko delo",
+   "year": 2016,
+   "school": "University of Ljubljana",
+   "url": "https://repozitorij.uni-lj.si/IzpisGradiva.php?id=97503",
+   "note": "Diploma thesis",
+   "cobiss": "3009380",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/3009380"
+   ]
+  },
+  {
+   "id": "Hubina2015Best",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Tatsiana Hubina",
+    "Klemen Kenda",
+    "Maja Škrjanc",
+    "Caterina Calefato"
+   ],
+   "title": "Best practices guide: Deliverable D8. 3: NRG4CAST",
+   "year": 2015,
+   "project": "NRG4CAST",
+   "note": "Project deliverable",
+   "cobiss": "229496323",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229496323"
+   ]
+  },
+  {
+   "id": "Koronaki2015Energy",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Irene Koronaki",
+    "Maja Škrjanc",
+    "Tatsiana Hubina",
+    "Klemen Kenda",
+    "Kostas Kalaboukas",
+    "Simon Mokorel",
+    "George Markogiannakis",
+    "Steffen Nienke",
+    "Hamodrakas Giannis",
+    "Caterina Calefato"
+   ],
+   "title": "Energy Forecasting and modelling in rural areas",
+   "year": 2015,
+   "booktitle": "IISA 2015, 6th International Conference on Information, Intelligence, Systems and Applications",
+   "url": "http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7388058",
+   "cobiss": "29384743",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/29384743"
+   ]
+  },
+  {
+   "id": "Kenda2015ModellingEnergy",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Klemen Kenda",
+    "Maja Škrjanc",
+    "Andrej Borštnik"
+   ],
+   "title": "Modelling in energy related scenarios",
+   "year": 2015,
+   "booktitle": "SiKDD 2015, Information Society",
+   "pages": "21--24",
+   "url": "http://library.ijs.si/Stacks/Proceedings/InformationSociety/2015/IS2015_Volume_E%20-%20Izkopavanje%20znanja.pdf",
+   "cobiss": "28954407",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/28954407"
+   ]
+  },
+  {
+   "id": "Kenda2015Modelling",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Klemen Kenda",
+    "Maja Škrjanc",
+    "Andrej Borštnik"
+   ],
+   "title": "Modelling of the complex data space: architecture and use cases from NRG4CAST project",
+   "year": 2015,
+   "booktitle": "IISA 2015, 6th International Conference on Information, Intelligence, Systems and Applications",
+   "url": "http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7388056",
+   "cobiss": "29384999",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/29384999"
+   ]
+  },
+  {
+   "id": "Nienke2015Validation",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Steffen Nienke",
+    "Klemen Kenda",
+    "Irene Koronaki"
+   ],
+   "title": "Validation of final rollout: Deliverable D7. 5: NRG4CAST",
+   "year": 2015,
+   "project": "NRG4CAST",
+   "note": "Project deliverable",
+   "cobiss": "229493507",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229493507"
+   ]
+  },
+  {
+   "id": "Kenda2014Challenges",
+   "type": "inproceedings",
+   "category": "abstract",
+   "authors": [
+    "Klemen Kenda",
+    "Klemen Kozmus Trajkovski",
+    "Dušan Petrovič"
+   ],
+   "title": "Challenges and possibilities of archiving orienteering maps",
+   "year": 2014,
+   "booktitle": "Positioning of Map Libraries in the (geo)Information Society",
+   "pages": "1",
+   "url": "http://www.nuk.uni-lj.si/nukeng4.asp?id=443246095",
+   "note": "Published abstract",
+   "cobiss": "6617441",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/6617441"
+   ]
+  },
+  {
+   "id": "Moraru2014Complex",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Alexandra Moraru",
+    "Klemen Kenda",
+    "Maja Škrjanc",
+    "Andrej Borštnik",
+    "Dunja Mladenić",
+    "Ioannis Chamodrakas"
+   ],
+   "title": "Complex event detection: Deliverable D4. 1: NRG4CAST",
+   "year": 2014,
+   "project": "NRG4CAST",
+   "note": "Project deliverable",
+   "cobiss": "229481731",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229481731"
+   ]
+  },
+  {
+   "id": "Skrjanc2014Decision",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Maja Škrjanc",
+    "Klemen Kenda",
+    "Marko Grobelnik",
+    "Dunja Mladenić"
+   ],
+   "title": "Decision support system and reasoning framework: Deliverable D5. 1: NRG4CAST",
+   "year": 2014,
+   "project": "NRG4CAST",
+   "note": "Project deliverable",
+   "cobiss": "229486083",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229486083"
+   ]
+  },
+  {
+   "id": "Susnik2014Field",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Rudolf Sušnik",
+    "Jimmy Nielsen",
+    "Jurij Jurše",
+    "Aleš Švigelj",
+    "Urban Kuhar",
+    "Klemen Kenda",
+    "Blaž Kažič",
+    "Ljupčo Jorgušeski",
+    "Silviu Nistor"
+   ],
+   "title": "Field trial measurement reports: D5.3 deliverable report",
+   "year": 2014,
+   "note": "Project report",
+   "cobiss": "30612263",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/30612263"
+   ],
+   "project": "SUNSEED"
+  },
+  {
+   "id": "Chamodrakas2014Final",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Ioannis Chamodrakas",
+    "Maja Škrjanc",
+    "Jasna Škrbec",
+    "Klemen Kenda",
+    "Alexandra Moraru"
+   ],
+   "title": "Final prototype of data gathering infrastructure: Deliverable D1. 6: NRG4CAST",
+   "year": 2014,
+   "project": "NRG4CAST",
+   "note": "Project deliverable",
+   "cobiss": "229391363",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229391363"
+   ]
+  },
+  {
+   "id": "Zajec2014Metadata",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Patrik Zajec",
+    "Klemen Kenda",
+    "Marko Grobelnik"
+   ],
+   "title": "Metadata generation prototype: Deliverable D3. 3: NRG4CAST",
+   "year": 2014,
+   "project": "NRG4CAST",
+   "note": "Project deliverable",
+   "cobiss": "229479939",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229479939"
+   ]
+  },
+  {
+   "id": "Kenda2014Modelling",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda",
+    "Maja Škrjanc",
+    "Branko Kavšek",
+    "Andrej Borštnik",
+    "Kristijan Mirčeta",
+    "Simon Mokorel"
+   ],
+   "title": "Modelling of the complex data space: Deliverable D3. 1: NRG4CAST",
+   "year": 2014,
+   "project": "NRG4CAST",
+   "note": "Project deliverable",
+   "cobiss": "229401859",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229401859"
+   ]
+  },
+  {
+   "id": "Kenda2014Multi",
+   "type": "inproceedings",
+   "category": "abstract",
+   "authors": [
+    "Klemen Kenda",
+    "Luka Stopar",
+    "Marko Grobelnik"
+   ],
+   "title": "Multi-level approach to sensor streams analysis",
+   "year": 2014,
+   "booktitle": "Discovery Science 2014, late-breaking papers",
+   "url": "http://ds2014.ijs.si/lbp/DS2014_LBP_complete.pdf",
+   "note": "Published abstract",
+   "cobiss": "28022823",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/28022823"
+   ]
+  },
+  {
+   "id": "Skrbec2014Cast",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Jasna Škrbec",
+    "Maja Škrjanc",
+    "Klemen Kenda",
+    "Alexandra Moraru"
+   ],
+   "title": "NRG4CAST: Deliverable D1. 4: Final Toolkit architecture specifications",
+   "year": 2014,
+   "project": "NRG4CAST",
+   "note": "Project deliverable",
+   "cobiss": "229384963",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229384963"
+   ]
+  },
+  {
+   "id": "Gustincic2014Preliminary",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "David Gustinčič",
+    "Kemal Alič",
+    "Blaž Kažič",
+    "Klemen Kenda",
+    "Mihael Mohorčič",
+    "Miha Smolnikar",
+    "Maja Škrjanc",
+    "Aleš Švigelj"
+   ],
+   "title": "Preliminary requirements and architectures for DSO-telecom converged communication networks in dense DEG smart energy grid networks: D2.2.1 deliverable report",
+   "year": 2014,
+   "note": "Project report",
+   "cobiss": "28173607",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/28173607"
+   ],
+   "project": "SUNSEED"
+  },
+  {
+   "id": "Gustincic2014PreliminarySpecification",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "David Gustinčič",
+    "Kemal Alič",
+    "Blaž Kažič",
+    "Klemen Kenda",
+    "Mihael Mohorčič",
+    "Miha Smolnikar",
+    "Maja Škrjanc",
+    "Aleš Švigelj"
+   ],
+   "title": "Preliminary specification of SUNSEED field trial requirements for communication, metering, data collection: D2.2.1 deliverable report",
+   "year": 2014,
+   "project": "SUNSEED",
+   "note": "Project report",
+   "cobiss": "28173863",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/28173863"
+   ]
+  },
+  {
+   "id": "Fortuna2014Qminer",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Blaž Fortuna",
+    "Jan Rupnik",
+    "Carolina Fortuna",
+    "Marko Grobelnik",
+    "Viktor Jovanoski",
+    "Mario Karlovčec",
+    "Blaž Kažič",
+    "Klemen Kenda",
+    "Gregor Leban",
+    "Jošt Novljan",
+    "Miha Papler",
+    "Luis Rei",
+    "Blaž Sovdat",
+    "Luka Stopar",
+    "Andrej Muhič"
+   ],
+   "title": "QMiner: data analytics platform for processing streams of structured and unstructuerd data",
+   "year": 2014,
+   "booktitle": "ES4ML Workshop, NIPS 2014, Montreal",
+   "cobiss": "29098791",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/29098791"
+   ]
+  },
+  {
+   "id": "Sanmartino2014Real",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Diego Sanmartino",
+    "Klemen Kenda",
+    "Steffen Nienke"
+   ],
+   "title": "Real time monitoring integration (2nd Prototype): Deliverable D6. 4: NRG4CAST",
+   "year": 2014,
+   "project": "NRG4CAST",
+   "note": "Project deliverable",
+   "cobiss": "229489667",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229489667"
+   ]
+  },
+  {
+   "id": "Kenda2014Root",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Klemen Kenda",
+    "Luka Stopar",
+    "Andrej Borštnik",
+    "Matic Kladnik",
+    "Marko Grobelnik",
+    "Luca Catani"
+   ],
+   "title": "Root cause analysis: Deliverable D4. 3: NRG4CAST",
+   "year": 2014,
+   "project": "NRG4CAST",
+   "note": "Project deliverable",
+   "cobiss": "229483779",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229483779"
+   ]
+  },
+  {
+   "id": "Novalija2014Semantic",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Inna Novalija",
+    "Jasna Škrbec",
+    "Klemen Kenda",
+    "Maja Škrjanc",
+    "Marko Grobelnik"
+   ],
+   "title": "Semantic enrichment prototype: Deliverable D3. 2: NRG4CAST",
+   "year": 2014,
+   "project": "NRG4CAST",
+   "note": "Project deliverable",
+   "cobiss": "229408515",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229408515"
+   ]
+  },
+  {
+   "id": "Mokorel2014Test",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Simon Mokorel",
+    "Klemen Kenda",
+    "Steffen Nienke"
+   ],
+   "title": "Test Cases and overall system evaluation results: Deliverable D6. 2: NRG4CAST",
+   "year": 2014,
+   "project": "NRG4CAST",
+   "note": "Project deliverable",
+   "cobiss": "229488899",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229488899"
+   ]
+  },
+  {
+   "id": "Christodoulaki2014Validation",
+   "type": "techreport",
+   "category": "report",
+   "authors": [
+    "Rosie Christodoulaki",
+    "Klemen Kenda",
+    "Jasna Škrbec",
+    "Simon Mokorel"
+   ],
+   "title": "Validation of laboratory installation: Deliverable D7. 3: NRG4CAST",
+   "year": 2014,
+   "project": "NRG4CAST",
+   "note": "Project deliverable",
+   "cobiss": "229491203",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/229491203"
+   ]
+  },
+  {
+   "id": "Skrjanc2013Event",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Maja Škrjanc",
+    "Klemen Kenda",
+    "Gašper Pintarič"
+   ],
+   "title": "Event processing in asset management",
+   "year": 2013,
+   "booktitle": "Information Society IS 2013",
+   "pages": "176--179",
+   "cobiss": "27216167",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/27216167"
+   ]
+  },
+  {
+   "id": "Kenda2013Mashups",
+   "type": "incollection",
+   "category": "chapter",
+   "authors": [
+    "Klemen Kenda",
+    "Carolina Fortuna",
+    "Alexandra Moraru",
+    "Dunja Mladenić",
+    "Blaž Fortuna",
+    "Marko Grobelnik"
+   ],
+   "title": "Mashups for the web of things",
+   "year": 2013,
+   "booktitle": "Semantic mashups: intelligent reuse of web resources",
+   "pages": "145--169",
+   "cobiss": "26524199",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/26524199"
+   ]
+  },
+  {
+   "id": "Kenda2013Usage",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Klemen Kenda",
+    "Jasna Škrbec",
+    "Maja Škrjanc"
+   ],
+   "title": "Usage of the Kalman filter for data cleaning of sensor data",
+   "year": 2013,
+   "booktitle": "Information Society IS 2013",
+   "pages": "172--175",
+   "cobiss": "27215911",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/27215911"
+   ]
+  },
+  {
+   "id": "Fortuna2012Building",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Carolina Fortuna",
+    "Matevž Vučnik",
+    "Blaž Fortuna",
+    "Klemen Kenda",
+    "Alexandra Moraru",
+    "Dunja Mladenić"
+   ],
+   "title": "Towards building a global oracle: a physical mashup using artificial intelligence technology",
+   "year": 2012,
+   "booktitle": "Pervasive 2012 Workshops, Newcastle",
+   "url": "http://www.webofthings.org/wot/2012/papers/Pervasive_WoT2012_Paper7.pdf",
+   "cobiss": "25921575",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/25921575"
+   ]
+  },
+  {
+   "id": "Kregar2008Inductively",
+   "type": "article",
+   "category": "journal",
+   "authors": [
+    "Zlatko Kregar",
+    "Nikša Krstulović",
+    "Slobodan Milošević",
+    "Klemen Kenda",
+    "Uroš Cvelbar",
+    "Miran Mozetič"
+   ],
+   "title": "Inductively coupled RF oxygen plasma studied by spatially resolved optical emission spectroscopy",
+   "year": 2008,
+   "journal": "IEEE Transactions on Plasma Science",
+   "volume": "36",
+   "number": "4",
+   "pages": "1368--1369",
+   "note": "Short scientific article",
+   "cobiss": "21914663",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/21914663"
+   ]
+  },
+  {
+   "id": "Kenda2005Analiza",
+   "type": "article",
+   "category": "popular",
+   "authors": [
+    "Klemen Kenda"
+   ],
+   "title": "Analiza vmesnih časov",
+   "year": 2005,
+   "journal": "Tabor: taborniška revija",
+   "number": "2",
+   "pages": "34",
+   "note": "Popular article (in Slovene)",
+   "cobiss": "1459878",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/1459878"
+   ]
+  },
+  {
+   "id": "Kenda2004Dnevnik",
+   "type": "article",
+   "category": "popular",
+   "authors": [
+    "Klemen Kenda"
+   ],
+   "title": "Dnevnik učitelja kitare",
+   "year": 2004,
+   "journal": "Tabor: taborniška revija",
+   "number": "1",
+   "pages": "40--41",
+   "note": "Popular article (in Slovene)",
+   "cobiss": "1399462",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/1399462"
+   ]
+  },
+  {
+   "id": "Kenda2004Taborniki",
+   "type": "article",
+   "category": "popular",
+   "authors": [
+    "Klemen Kenda"
+   ],
+   "title": "Taborniki na spletu. Spam, spam, spam ---",
+   "year": 2004,
+   "journal": "Tabor: taborniška revija",
+   "number": "1",
+   "pages": "22--23",
+   "note": "Popular article (in Slovene)",
+   "cobiss": "1395622",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/1395622"
+   ]
+  },
+  {
+   "id": "Kenda2004TabornikiSpletu",
+   "type": "article",
+   "category": "popular",
+   "authors": [
+    "Klemen Kenda"
+   ],
+   "title": "Taborniki na spletu. Zaščita proti spamu",
+   "year": 2004,
+   "journal": "Tabor: taborniška revija",
+   "number": "2",
+   "pages": "16",
+   "note": "Popular article (in Slovene)",
+   "cobiss": "1397926",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/1397926"
+   ]
+  },
+  {
+   "id": "Kenda2004Tabornis",
+   "type": "article",
+   "category": "popular",
+   "authors": [
+    "Klemen Kenda"
+   ],
+   "title": "Taborniški športi. Orientacijski tek",
+   "year": 2004,
+   "journal": "Tabor: taborniška revija",
+   "number": "2",
+   "pages": "30--31",
+   "note": "Popular article (in Slovene)",
+   "cobiss": "1398438",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/1398438"
+   ]
+  },
+  {
+   "id": "Smolej2000Accelerator",
+   "type": "inproceedings",
+   "category": "conference",
+   "authors": [
+    "Matjaž Smolej",
+    "Bogdan Jeram",
+    "Klemen Kenda",
+    "Igor Križnar",
+    "Borut Lesjak",
+    "Martin Perko",
+    "Uroš Platiše",
+    "Mark Pleško"
+   ],
+   "title": "Accelerator control with the LonWorks fieldbus",
+   "year": 2000,
+   "booktitle": "Accelerator and Large Experimental Physics Control Systems (ICALEPCS)",
+   "pages": "401--403",
+   "cobiss": "15286055",
+   "verified_on": "2026-12-09",
+   "sources": [
+    "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/15286055"
+   ]
+  }
+ ]
+}

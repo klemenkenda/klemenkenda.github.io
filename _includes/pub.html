@@ -1,0 +1,13 @@
+{%- comment -%} Renders one publication record: {% include pub.html w=record %} {%- endcomment -%}
+{%- assign w = include.w -%}
+<li class="pub">
+  <span class="pub__title">{% if w.doi %}<a href="https://doi.org/{{ w.doi }}">{{ w.title }}</a>{% elsif w.url %}<a href="{{ w.url }}">{{ w.title }}</a>{% else %}{{ w.title }}{% endif %}</span>
+  <span class="pub__authors">
+    {%- for a in w.authors limit: 6 -%}
+      {%- if a == "Klemen Kenda" -%}<strong>{{ a }}</strong>{%- else -%}{{ a }}{%- endif -%}
+      {%- unless forloop.last -%}, {% endunless -%}
+    {%- endfor -%}
+    {%- if w.authors.size > 6 %}, et al.{% endif -%}
+  </span>
+  <span class="pub__venue">{{ w.journal | default: w.booktitle | default: w.school }}, {{ w.year }}</span>
+</li>

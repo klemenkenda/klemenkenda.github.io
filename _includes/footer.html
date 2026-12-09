@@ -1,0 +1,20 @@
+<footer class="site-footer" id="site-footer">
+  <div class="container site-footer__inner">
+    <div>
+      <p class="site-footer__name">{{ site.author.name }}</p>
+      <p>{{ site.affiliation.department }}<br>{{ site.affiliation.institute }}<br>{{ site.affiliation.address }}</p>
+      <p><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+    </div>
+    <div>
+      <p class="site-footer__label">Profiles</p>
+      <ul>
+        {%- for s in site.data.social -%}<li><a href="{{ s.url }}">{{ s.title }}</a></li>{%- endfor -%}
+      </ul>
+    </div>
+    <div>
+      <p class="site-footer__label">Outside research</p>
+      <p>I compete in <a href="{{ '/orienteering/' | relative_url }}">orienteering</a> and teach <a href="{{ '/dancing/' | relative_url }}">West Coast Swing</a>.</p>
+    </div>
+  </div>
+  <div class="container site-footer__bottom">© {{ site.time | date: "%Y" }} {{ site.author.name }}</div>
+</footer>

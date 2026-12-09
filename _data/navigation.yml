@@ -1,0 +1,13 @@
+# Main navigation (research first). Orienteering and Dancing are linked from the footer.
+- title: Research
+  url: /research/
+- title: Publications
+  url: /publications/
+- title: Projects
+  url: /projects/
+- title: Teaching
+  url: /teaching/
+- title: CV
+  url: /cv/
+- title: Contact
+  url: /contact/

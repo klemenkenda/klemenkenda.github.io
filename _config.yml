@@ -1,0 +1,65 @@
+# Site settings ---------------------------------------------------------------
+title: Klemen Kenda
+tagline: Researcher · Department for Artificial Intelligence (E3), Jožef Stefan Institute
+description: >-
+  Klemen Kenda, researcher in machine learning for streaming and heterogeneous
+  data at the Department for Artificial Intelligence (E3), Jožef Stefan Institute.
+url: https://klemenkenda.github.io
+baseurl: ""
+lang: en
+
+author:
+  name: Klemen Kenda
+  email: klemen.kenda@ijs.si
+
+# Shown in the footer
+affiliation:
+  department: Department for Artificial Intelligence (E3)
+  institute: Jožef Stefan Institute
+  institute_url: https://www.ijs.si/
+  department_url: https://ailab.ijs.si/
+  address: Jamova cesta 39, SI-1000 Ljubljana, Slovenia
+  map_url: https://maps.google.com/?q=Jamova+cesta+39,+1000+Ljubljana
+
+# Build -----------------------------------------------------------------------
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+permalink: pretty
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Page content lives in _pages/ (underscore folders are skipped unless included)
+include:
+  - _pages
+
+# Per-page presentation options (kept here so content files stay untouched)
+#   list_style:    timeline | refs  — how bullet lists render
+#   page_class:    extra class on the page wrapper (e.g. research)
+defaults:
+  - scope: { path: "_pages" }
+    values: { layout: page }
+  - scope: { path: "_pages/news.md" }
+    values: { list_style: timeline }
+  - scope: { path: "_pages/publications.md" }
+    values: { list_style: refs }
+  - scope: { path: "_pages/research.md" }
+    values: { page_class: research }
+
+# Never publish internal material (editorial notes, tooling, Claude config)
+exclude:
+  - README.md
+  - .claude/
+  - _research/
+  - Klemen_Kenda_avtobiografija.pdf
+  - .env
+  - .vscode/
+  - .idea/
+  - Gemfile
+  - Gemfile.lock
+  - scripts/
+  - vendor/
+  - node_modules/

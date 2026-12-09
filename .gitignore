@@ -1,0 +1,11 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+.bundle/
+Gemfile.lock
+
+# Private working material: kept locally, never committed to the public repo
+_research/
+Klemen_Kenda_avtobiografija.pdf

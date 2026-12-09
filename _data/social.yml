@@ -1,0 +1,13 @@
+# Footer "Follow me on" icons. `icon` must match a symbol in _includes/icons.html.
+- title: GitHub
+  url: https://github.com/klemenkenda
+  icon: github
+- title: LinkedIn
+  url: https://si.linkedin.com/in/klemen-kenda-b475084
+  icon: linkedin
+- title: ORCID
+  url: https://orcid.org/0000-0002-4918-0650
+  icon: orcid
+- title: ResearchGate
+  url: https://www.researchgate.net/profile/Klemen-Kenda-2
+  icon: researchgate
