@@ -61,7 +61,20 @@ National titles:
 Other national-championship medals:
 
 - **PreO:** silver 2022 ([results](https://www.orientacijska-zveza.si/datoteke/rezultati/2022_09_MeninaTrailO2022_PreO_Results.pdf)); bronze 2014 ([results](https://www.orientacijska-zveza.si/datoteke/rezultati/2014_09_DP_PreO_results.pdf)) and 2020 ([results](https://www.orientacijska-zveza.si/datoteke/rezultati/2020_03_LipicaTrailO_PreO_Results.pdf)).
-- **TempO:** silver 2019 ([results](https://www.orientacijska-zveza.si/datoteke/rezultati/2019_09_DP%20TempO_Menina.pdf)); bronze 2017 ([results](https://www.orientacijska-zveza.si/datoteke/rezultati/2017_10_DPTempO_results.pdf)).
+- **TempO:** see the table below.
+
+Slovenian TempO championships, every year I competed:
+
+| Year | Overall | Among Slovenians | Results |
+|---|---|---|---|
+| 2017 | 5th | 3rd (bronze) | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2017_10_DPTempO_results.pdf) |
+| 2019 | 4th | 2nd (silver) | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2019_09_DP%20TempO_Menina.pdf) |
+| 2021 | 10th | 7th | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2021_10_DPTempO_results.pdf) |
+| 2022 | 3rd | 1st | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2022_08_dptempo.html) |
+| 2023 | 2nd | 1st | [Results](https://top.yq.cz/event/slovenian-nc-in-tempo/race/slovenian-nc-in-tempo-1/) |
+| 2024 | 2nd | 1st (champion) | [Results](https://top.yq.cz/event/dp-tempo/race/dp-tempo-1/) |
+
+<!-- TODO: confirm whether 2022 and 2023 (best Slovenian, behind foreign competitors) count as national TempO titles. -->
 
 [Results in the TrailO database (TOP)](https://top.yq.cz/person/kenda-klemen/results) · [IOF Eventor profile](https://eventor.orienteering.sport/Athletes/Details/11652).
 
