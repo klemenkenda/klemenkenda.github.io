@@ -4,7 +4,7 @@ description: Classical guitar performance, chamber music and teaching.
 layout: page
 permalink: /guitar/
 nav_order: 8
-last_verified: 2026-12-09
+last_verified: 2026-12-11
 ---
 
 I play **classical guitar**.
@@ -28,9 +28,12 @@ My solo repertoire is mostly Spanish and Romantic guitar music:
 
 ## Performances
 
-- **Brenk 2000** classical guitar festival.
 - **“Z roko v roki”**, Ljubljana, 8 November 2008: Tárrega's Preludio and *Capricho árabe*, and Strajnar's *Pravljica za Mihca*.
 - **30th Idrija Lace Festival**, Idrija, 17 June 2011: exhibition opening, in a trio with flautists **Petra Marinko** and **Špela Flajšaker**. We played the Andante semplice from Madeleine Dring's *Trio for flute, oboe and piano* and Piazzolla's *Oblivion*.
+
+## Organising
+
+I organised the **Brenk 2000** classical guitar festival.
 
 ## Teaching and arranging
 
