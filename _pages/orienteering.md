@@ -13,7 +13,7 @@ I compete in foot and trail orienteering for **Orientacijski klub Azimut (OK Azi
 
 **At a glance**
 
-- **[Competing](#competing):** trail-orienteering international for Slovenia at European and World championships; Slovenian PreO champion (2009, 2011, 2026) and TempO champion (2024).
+- **[Competing](#competing):** trail-orienteering international for Slovenia at European and World championships; Slovenian champion in PreO (2009, 2011, 2026), the PreO relay (2019, 2022, 2023, 2026) and TempO (2024).
 - **[Federation service](#federation-and-club-service):** president of the Slovenian Orienteering Federation (elected 2014) and vice-president of the South East European Orienteering Association (elected 2017).
 - **[Organising and mapping](#mapping-and-organising):** event director of Cerkno Cup, head of timing at EYOC 2026, and maps drawn since 2005.
 - **[Teaching](#teaching-orienteering):** more than two decades of teaching, from scout courses to junior-team camps.
@@ -45,10 +45,23 @@ In trail orienteering I have represented Slovenia at the European TrailO Champio
 - **15th** in the Palmanova TempO and **17th** in the Etrusk TempO, Italy, 2023.
 - **19th** in the PreO at the Hungarian Autumn TrailO Weekend 2022.
 
+Other wins and podiums:
+
+- **1st of 48** in the Piran TempO, 4 December 2022. [Results](https://top.yq.cz/event/piran-tempo/race/piran-tempo/)
+- **Overall winner** of the PreO Promo League 2021/22 (MZ21). [Standings](https://www.orientacijska-zveza.si/datoteke/rezultati/2022_03_PreOPromoLiga2021_22.pdf)
+- **3rd** in the Rak TrailO 2023 PreO sprint, 24 September 2023. [Results](https://top.yq.cz/event/rak-trailo-2023/race/rak-trailo-2023-1/)
+- **2nd** in the 3rd Vihor PreO Challenge, Ključi Brdo, Croatia, 12 April 2008. [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/preo_results_2008_04_12_E.pdf)
+
 National titles:
 
 - **Slovenian PreO champion 2026**. [Results](https://top.yq.cz/event/slovenian-trailo-championships-2026/race/slovenian-preo-championship-2026/)
 - **Slovenian TempO champion 2024**. [Results](https://top.yq.cz/event/dp-tempo/race/dp-tempo-1/)
+- **Slovenian PreO relay champion** with OK Azimut in 2019, 2022, 2023 and 2026, every year I ran in the relay. Results: [2019](https://www.orientacijska-zveza.si/datoteke/rezultati/2019_09_DP_Stafete_TrailO_Relay_Menina.pdf) · [2022](https://www.orientacijska-zveza.si/datoteke/rezultati/2022_03_LipicaTrailO_Results.pdf) · [2023](https://www.orientacijska-zveza.si/datoteke/rezultati/2023_03_DPStafete_results.pdf) · [2026](https://top.yq.cz/series/slovenian-relay-championships-2026/results/total-results).
+
+Other national-championship medals:
+
+- **PreO:** silver 2022 ([results](https://www.orientacijska-zveza.si/datoteke/rezultati/2022_09_MeninaTrailO2022_PreO_Results.pdf)); bronze 2014 ([results](https://www.orientacijska-zveza.si/datoteke/rezultati/2014_09_DP_PreO_results.pdf)) and 2020 ([results](https://www.orientacijska-zveza.si/datoteke/rezultati/2020_03_LipicaTrailO_PreO_Results.pdf)).
+- **TempO:** silver 2019 ([results](https://www.orientacijska-zveza.si/datoteke/rezultati/2019_09_DP%20TempO_Menina.pdf)); bronze 2017 ([results](https://www.orientacijska-zveza.si/datoteke/rezultati/2017_10_DPTempO_results.pdf)).
 
 [Results in the TrailO database (TOP)](https://top.yq.cz/person/kenda-klemen/results) · [IOF Eventor profile](https://eventor.orienteering.sport/Athletes/Details/11652).
 
