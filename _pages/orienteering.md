@@ -56,7 +56,7 @@ National titles:
 
 - **Slovenian PreO champion 2026**. [Results](https://top.yq.cz/event/slovenian-trailo-championships-2026/race/slovenian-preo-championship-2026/)
 - **Slovenian TempO champion 2024**. [Results](https://top.yq.cz/event/dp-tempo/race/dp-tempo-1/)
-- **Slovenian PreO relay champion** with OK Azimut in 2019, 2022, 2023 and 2026, every year I ran in the relay. Results: [2019](https://www.orientacijska-zveza.si/datoteke/rezultati/2019_09_DP_Stafete_TrailO_Relay_Menina.pdf) · [2022](https://www.orientacijska-zveza.si/datoteke/rezultati/2022_03_LipicaTrailO_Results.pdf) · [2023](https://www.orientacijska-zveza.si/datoteke/rezultati/2023_03_DPStafete_results.pdf) · [2026](https://top.yq.cz/series/slovenian-relay-championships-2026/results/total-results).
+- **Slovenian PreO relay champion** with OK Azimut in 2019, 2022, 2023 and 2026, every year I ran in the relay. In 2024 I organised the championship in Logatec instead. Results: [2019](https://www.orientacijska-zveza.si/datoteke/rezultati/2019_09_DP_Stafete_TrailO_Relay_Menina.pdf) · [2022](https://www.orientacijska-zveza.si/datoteke/rezultati/2022_03_LipicaTrailO_Results.pdf) · [2023](https://www.orientacijska-zveza.si/datoteke/rezultati/2023_03_DPStafete_results.pdf) · [2026](https://top.yq.cz/series/slovenian-relay-championships-2026/results/total-results).
 
 Other national-championship medals:
 
@@ -125,6 +125,7 @@ Earlier highlights:
 - coordinating timing at the **European Youth Orienteering Championships 2006**
 - running the winter and summer leagues in 2007–2009
 - organising school championships in Cerkno
+- organising the Slovenian PreO relay championship, Logatec, 2024 ([results](https://top.yq.cz/event/dp-relay/race/dp-relay))
 
 **Mapping.** I have drawn and revised maps since 2005:
 
