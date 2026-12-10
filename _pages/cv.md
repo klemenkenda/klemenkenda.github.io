@@ -56,4 +56,4 @@ Co-supervisor of bachelor's theses at the University of Ljubljana: Domen Hočeva
 
 ## Outside research
 
-President of the Slovenian Orienteering Federation (elected 2014), event director of Cerkno Cup 2018 (which hosted the South East European Orienteering and Masters Orienteering Championships), and West Coast Swing instructor in Ljubljana.
+President of the Slovenian Orienteering Federation (elected 2014), event director of Cerkno Cup 2018 (which hosted the South East European Orienteering and Masters Orienteering Championships), West Coast Swing instructor in Ljubljana, and co-organiser of the [Slovenian Open](https://slovenianopen.dance/) West Coast Swing event.

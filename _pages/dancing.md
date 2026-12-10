@@ -4,7 +4,7 @@ description: West Coast Swing teaching, competition and learning.
 layout: page
 permalink: /dancing/
 nav_order: 7
-last_verified: 2026-12-09
+last_verified: 2026-12-11
 ---
 
 # Dancing
@@ -19,6 +19,8 @@ I dance and teach **West Coast Swing**. I first encountered the dance more than 
 ## Teaching dance
 
 I teach with **Nives Đorđević** at **Dancing Buddha** in Ljubljana. I began leading classes independently in **2025**. Our public site, **[Westie](https://westie.si/)**, has current courses, workshops, private-lesson information and contact details.
+
+I co-organise **[Slovenian Open](https://slovenianopen.dance/)**, a West Coast Swing event in Slovenia.
 
 I wrote a **Jack & Jill competition handbook**. [Handbook and materials](https://westie.si/gradivo).
 
