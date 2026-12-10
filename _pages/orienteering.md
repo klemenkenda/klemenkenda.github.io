@@ -4,12 +4,25 @@ description: Orienteering competition, federation service, mapping and event org
 layout: page
 permalink: /orienteering/
 nav_order: 6
-last_verified: 2026-12-09
+last_verified: 2026-12-11
 ---
 
 # Orienteering
 
 I compete in foot and trail orienteering for **Orientacijski klub Azimut (OK Azimut)** in Slovenia. Over the years I have also raced mountain-bike orienteering (MTB-O) and ski orienteering (Ski-O).
+
+**At a glance**
+
+- **[Competing](#competing):** trail-orienteering international for Slovenia at European and World championships; Slovenian PreO champion (2009, 2011, 2026) and TempO champion (2024).
+- **[Federation service](#federation-and-club-service):** president of the Slovenian Orienteering Federation (elected 2014) and vice-president of the South East European Orienteering Association (elected 2017).
+- **[Organising and mapping](#mapping-and-organising):** event director of Cerkno Cup, head of timing at EYOC 2026, and maps drawn since 2005.
+- **[Teaching](#teaching-orienteering):** more than two decades of teaching, from scout courses to junior-team camps.
+- **[Technology](#orienteering-and-technology):** federation website, live GPS tracking, split times sent live from the forest, and GPS route analysis.
+
+<figure class="page-figure">
+  <img src="{{ '/assets/img/orienteering/cerkno-cup-2022-predgrize.jpg' | relative_url }}" width="1600" height="1147" loading="eager" alt="Orienteering map Predgriže 3 at 1:7,500, with the purple 16-control M21E course for Cerkno Cup 2022 day two, a control-description table and the OK Azimut and Cerkno Cup logos.">
+  <figcaption>Cerkno Cup 2022, day two: the M21E course on the Predgriže 3 map, published by my club, OK Azimut. Map by Jan Drbal, Otto Hartvich, Zdeněk Sokolář and Jiří Vištejn.</figcaption>
+</figure>
 
 <figure class="page-figure page-figure--portrait page-figure--right">
   <img src="{{ '/assets/img/orienteering/24h-relay-2016.jpg' | relative_url }}" width="800" height="1200" loading="lazy" alt="Klemen Kenda running along a forest path past course tape, wearing a relay bib and holding a SportIdent timing chip.">
