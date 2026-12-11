@@ -12,20 +12,19 @@ last_verified: 2026-12-11
 I started as a runner, competing in foot orienteering for **OK Azimut** and for the Slovenian team at the World University Orienteering Championships in Košice in 2006. From running I moved to coaching and then to selecting national teams. After an injury I took up trail orienteering (PreO); along the way I have also raced mountain-bike and ski orienteering. I am an event director, and I have been president of OK Azimut, president of the Slovenian Orienteering Federation and vice-president of the South East European Orienteering Association. I have organised several youth training camps. The work I am proudest of is setting up a system for youth orienteering in Slovenia.
 
 <figure class="page-figure">
-  <img src="{{ '/assets/img/orienteering/orienteering-journey-sketch.svg' | relative_url }}" width="1200" height="800" loading="eager" alt="Orienteering-style map of Europe with a purple course overprint and a control-description panel. From a start in Cerkno, Slovenia, the course visits: 1. Trentino, Italy, WOC 2014; 2. Savoie, France, WOC 2011 races; 3. Portugal, Portugal O-Meeting; 4. Bütgenbach, Belgium, World Schools Championship; 5. Gothenburg, Sweden, PreO; 6. Trondheim, Norway, WOC training camp, 2009; 7. Sweden, Tiomila; 8. Kangasala, Finland, Jukola 2019; 9. Karelian Isthmus, Russia, Russian Champs 2019 · Nord-West club; 10. Jelenia Góra, Poland, WTOC 2022; 11. Košice, Slovakia, WUOC 2006; 12. Hungary, 24-hour relay; 13. Chișinău, Moldova, SEEOC 2019; 14. Bolu, Turkey, SEEOA meeting 2018; 15. Shkodër, Albania, Erasmus; 16. Žabljak, Montenegro, SEEOC 2017; 17. Fruška gora, Serbia, SEEOC 2014; then finishes back home. Land is yellow for open land, white for forest and light green for dense forest, with brown contours.">
-  <figcaption>My orienteering as a course across Europe. Yellow is open land, white forest, light green dense forest; contours every 250 m.</figcaption>
+{% include orienteering-map.html %}
+  <figcaption>My orienteering as a course across Europe. Hover over or tap a control to see what I did there and when. Yellow is open land, white forest, light green dense forest; contours every 250 m.</figcaption>
 </figure>
 
 <figure class="page-figure page-figure--portrait page-figure--right">
   <img src="{{ '/assets/img/orienteering/24h-relay-2016.jpg' | relative_url }}" width="800" height="1200" loading="lazy" alt="Klemen Kenda running along a forest path past course tape, wearing a relay bib and holding a SportIdent timing chip.">
-  <figcaption>On the run at a 24-hour relay, 2016.</figcaption>
+  <figcaption>On the run at the 24-hour relay at Kab-hegy, Hungary, 2016, where our Slovenian team finished third.</figcaption>
 </figure>
 
 ## Competing
 
-In foot orienteering I have raced abroad for many years, including the two great Nordic relays: **Tiomila** in Sweden and **Jukola** in Kangasala, Finland (2019).
+In foot orienteering I have raced abroad for many years, including the two great Nordic relays: **Tiomila** in Sweden (2013) and **Jukola** in Kangasala, Finland (2019).
 
-<!-- TODO: confirm the Tiomila year (possibly 2012). -->
 
 In trail orienteering I have represented Slovenia at the European TrailO Championships in Finland in 2022 and 2024 (Turku), and at the World TrailO Championships in Jelenia Góra, Poland (2022), and Zákupy, Czech Republic (2023). My best international results:
 
