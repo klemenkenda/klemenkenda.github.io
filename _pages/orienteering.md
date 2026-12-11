@@ -65,14 +65,14 @@ Other national-championship medals:
 
 Slovenian TempO championships, every year I competed:
 
-| Year | Overall | Among Slovenians | Results |
-|---|---|---|---|
-| 2017 | 5th | 3rd (bronze) | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2017_10_DPTempO_results.pdf) |
-| 2019 | 4th | 2nd (silver) | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2019_09_DP%20TempO_Menina.pdf) |
-| 2021 | 10th | 7th | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2021_10_DPTempO_results.pdf) |
-| 2022 | 3rd | 1st | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2022_08_dptempo.html) |
-| 2023 | 2nd | 1st | [Results](https://top.yq.cz/event/slovenian-nc-in-tempo/race/slovenian-nc-in-tempo-1/) |
-| 2024 | 2nd | 1st (champion) | [Results](https://top.yq.cz/event/dp-tempo/race/dp-tempo-1/) |
+| Year | Venue | Overall | Among Slovenians | Ahead of me | Results |
+|---|---|---|---|---|---|
+| 2017 | Idrija | 5th | 3rd (bronze) | Renato Bettin (ITA), Krešo Keresteš, Jasminka Cindrić Perković (CRO), Aleš Poljanšek | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2017_10_DPTempO_results.pdf) |
+| 2019 | Menina planina | 4th | 2nd (silver) | Ján Furucz (SVK), Emil Kacin, Šimon Mižur (SVK) | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2019_09_DP%20TempO_Menina.pdf) |
+| 2021 | | 10th | 7th | six Slovenians and three Italians, led by Susy De Pieri (ITA) | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2021_10_DPTempO_results.pdf) |
+| 2022 | Črni Vrh nad Idrijo | 3rd | 1st | Susy De Pieri (ITA), Daniele Danieli (ITA) | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2022_08_dptempo.html) |
+| 2023 | Črni Vrh | 2nd | 1st | Iva Lovrec (CRO) | [Results](https://top.yq.cz/event/slovenian-nc-in-tempo/race/slovenian-nc-in-tempo-1/) |
+| 2024 | | 2nd | 1st (champion) | Ján Furucz (SVK) | [Results](https://top.yq.cz/event/dp-tempo/race/dp-tempo-1/) |
 
 <!-- TODO: confirm whether 2022 and 2023 (best Slovenian, behind foreign competitors) count as national TempO titles. -->
 
