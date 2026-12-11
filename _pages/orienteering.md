@@ -9,19 +9,11 @@ last_verified: 2026-12-11
 
 # Orienteering
 
-I compete in foot and trail orienteering for **Orientacijski klub Azimut (OK Azimut)** in Slovenia. Over the years I have also raced mountain-bike orienteering (MTB-O) and ski orienteering (Ski-O).
-
-**At a glance**
-
-- **[Competing](#competing):** trail-orienteering international for Slovenia at European and World championships; Slovenian champion in PreO (2009, 2011, 2026), the PreO relay (2019, 2022, 2023, 2026) and TempO (2024).
-- **[Federation service](#federation-and-club-service):** president of the Slovenian Orienteering Federation (elected 2014) and vice-president of the South East European Orienteering Association (elected 2017).
-- **[Organising and mapping](#mapping-and-organising):** event director of Cerkno Cup, head of timing at EYOC 2026, and maps drawn since 2005.
-- **[Teaching](#teaching-orienteering):** more than two decades of teaching, from scout courses to junior-team camps.
-- **[Technology](#orienteering-and-technology):** federation website, live GPS tracking, split times sent live from the forest, and GPS route analysis.
+I am first of all a runner. I race foot orienteering for **Orientacijski klub Azimut (OK Azimut)** in Slovenia, and the races I love most are far from home: the great Nordic night relays, **Tiomila** in Sweden and **Jukola** in Finland, and races in Russia, France and Norway. Over the years I have also raced mountain-bike and ski orienteering, and more recently trail orienteering, where I have represented Slovenia at European and World championships and won national titles in PreO, TempO and the PreO relay. Around the racing grew everything else: I led the Slovenian Orienteering Federation, directed Cerkno Cup, drew maps, ran timing at international championships, taught orienteering for more than twenty years and built websites, results systems and live tracking for the sport.
 
 <figure class="page-figure">
-  <img src="{{ '/assets/img/orienteering/cerkno-cup-2022-predgrize.jpg' | relative_url }}" width="1600" height="1147" loading="eager" alt="Orienteering map Predgriže 3 at 1:7,500, with the purple 16-control M21E course for Cerkno Cup 2022 day two, a control-description table and the OK Azimut and Cerkno Cup logos.">
-  <figcaption>Cerkno Cup 2022, day two: the M21E course on the Predgriže 3 map, published by my club, OK Azimut. Map by Jan Drbal, Otto Hartvich, Zdeněk Sokolář and Jiří Vištejn.</figcaption>
+  <img src="{{ '/assets/img/orienteering/orienteering-journey-sketch.svg' | relative_url }}" width="1200" height="620" loading="eager" alt="Hand-drawn sketch of an orienteering course across Europe: from a start triangle in Cerkno, Slovenia, through controls in France, Norway, Tiomila in Sweden, Jukola in Finland and Russia, to a finish back home labelled trail-O titles, federation, Cerkno Cup, maps, timing and teaching.">
+  <figcaption>My orienteering, sketched as a course.</figcaption>
 </figure>
 
 <figure class="page-figure page-figure--portrait page-figure--right">
@@ -115,6 +107,11 @@ Earlier highlights:
 **European Youth Orienteering Championships 2026, Nova Gorica — Head of timing.** Twenty years after coordinating timing at EYOC 2006, I led timing at the 2026 championships. Alongside it I built the [EYOC Archive](https://eyoc.spletne-resitve.eu/), a searchable database of every EYOC result since 2002, with medal tables, country rankings and athlete histories. [Source code](https://github.com/klemenkenda/eyoc-archive).
 
 **Cerkno Cup 2018, with the South East European Orienteering Championships and South East European Masters Orienteering Championships: event director.**
+
+<figure class="page-figure">
+  <img src="{{ '/assets/img/orienteering/cerkno-cup-2022-predgrize.jpg' | relative_url }}" width="1600" height="1147" loading="lazy" alt="Orienteering map Predgriže 3 at 1:7,500, with the purple 16-control M21E course for Cerkno Cup 2022 day two, a control-description table and the OK Azimut and Cerkno Cup logos.">
+  <figcaption>Cerkno Cup 2022, day two: the M21E course on the Predgriže 3 map, published by my club, OK Azimut. Map by Jan Drbal, Otto Hartvich, Zdeněk Sokolář and Jiří Vištejn.</figcaption>
+</figure>
 
 **2014 — Archiving orienteering maps.** With Klemen Kozmus Trajkovski and Dušan Petrovič, I co-authored *Challenges and possibilities of archiving orienteering maps*, presented at the 19th conference of the Groupe des Cartothécaires (LIBER map librarians), Ljubljana. [COBISS record](https://plus-legacy.cobiss.net/cobiss/si/sl/bib/6617441).
 
