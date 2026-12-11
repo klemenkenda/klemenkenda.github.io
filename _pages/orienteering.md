@@ -29,12 +29,10 @@ In foot orienteering I have raced abroad for many years, including the two great
 In trail orienteering I have represented Slovenia at the European TrailO Championships in Finland in 2022 and 2024 (Turku), and at the World TrailO Championships in Jelenia Góra, Poland (2022), and Zákupy, Czech Republic (2023). My best international results:
 
 - **2nd** in the PreO-Sprint in Finland, 4 May 2024, just before the European championships.
-- **3rd** in the TempO at the Croatian championships in Oroslavje, 2024.
 - **8th** in the NoseHill PreO, Finland, 2024, and **12th** in the second PreO warm-up race before the European championships.
 - **14th** in TempO qualification heat B at the World TrailO Championships 2022.
 - **15th** in the PreO day-two race at the World TrailO Championships 2023.
 - **15th** in the Palmanova TempO and **17th** in the Etrusk TempO, Italy, 2023.
-- **19th** in the PreO at the Hungarian Autumn TrailO Weekend 2022.
 
 National titles:
 
