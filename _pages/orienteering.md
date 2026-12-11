@@ -37,23 +37,11 @@ In trail orienteering I have represented Slovenia at the European TrailO Champio
 - **15th** in the Palmanova TempO and **17th** in the Etrusk TempO, Italy, 2023.
 - **19th** in the PreO at the Hungarian Autumn TrailO Weekend 2022.
 
-Other wins and podiums:
-
-- **1st of 48** in the Piran TempO, 4 December 2022.
-- **Overall winner** of the PreO Promo League 2021/22 (MZ21).
-- **3rd** in the Rak TrailO 2023 PreO sprint, 24 September 2023.
-- **2nd** in the 3rd Vihor PreO Challenge, Ključi Brdo, Croatia, 12 April 2008.
-
 National titles:
 
-- **Slovenian PreO champion 2026**.
-- **Slovenian TempO champion 2024**.
+- **Slovenian PreO champion** in 2009, 2011 and 2026.
+- **Slovenian TempO champion** in 2022, 2023 and 2024.
 - **Slovenian PreO relay champion** with OK Azimut in 2019, 2022, 2023 and 2026, every year I ran in the relay. In 2024 I organised the championship in Logatec instead.
-
-Other national-championship medals:
-
-- **PreO:** silver 2022; bronze 2014 and 2020.
-- **TempO:** silver 2019; bronze 2017.
 
 <figure class="page-figure page-figure--portrait">
   <img src="{{ '/assets/img/orienteering/preo-budapest-2022.jpg' | relative_url }}" width="800" height="1200" loading="lazy" alt="Klemen Kenda in the Slovenian national team jacket, wearing start number 175, on a forest path at a trail-orienteering event in Hungary.">
@@ -75,9 +63,7 @@ Other national-championship medals:
 Earlier highlights:
 
 - **Reigning ex-Yugoslav relay champion**: my relay team won the title on 18 April 2010 and still holds it.
-- **Slovenian PreO champion** in 2009 and 2011.
 - **Member of the Slovenian team** at the World University Orienteering Championships, Košice, 2006.
-- **Bronze medals** at the Slovenian relay championships in 2006 and 2008 (M21) and in the mixed relay in 2013.
 - **Winner of the M35 class in all three races** (long, middle and sprint) at the Vojvodina Open 2014 in Vrdnik, Serbia, held together with the South East European Championships.
 - **Summer league (OLP):** overall winner in 2008 and 2010.
 - **Best World Ranking Event result:** 12th in M21E at Zagreb Open 2007.
