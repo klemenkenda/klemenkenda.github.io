@@ -13,7 +13,7 @@ last_verified: 2026-12-09
 - **November:** started work on **ELEXAI**, the Horizon Europe project *European Lexicographic Infrastructure for Artificial Intelligence* (2026–2029), coordinated by the Jožef Stefan Institute. [CORDIS](https://cordis.europa.eu/project/id/101293013)
 - **October:** best paper award at SiKDD 2026 for *Exploring Feedback-Aware Retrieval for IT Support First-Reply Generation*, with my student Domen Jeršek and Blaž Kažič.
 - **October:** four co-authored papers at SiKDD 2026, on feedback-aware retrieval for IT support, pseudo-labelling criteria for active learning, active learning for power-grid security and feature selection for semiconductor defect detection. [Programme](https://aile3.ijs.si/dunja/SiKDD2026/)
-- **October:** Slovenian PreO (trail orienteering) champion. [Results](https://top.yq.cz/event/slovenian-trailo-championships-2026/race/slovenian-preo-championship-2026/)
+- **October:** Slovenian PreO (trail orienteering) champion.
 - **Supervision:** Nace Koprivec's bachelor's thesis on a digital twin for environmental-data monitoring.
 
 ## 2025

@@ -47,36 +47,21 @@ In trail orienteering I have represented Slovenia at the European TrailO Champio
 
 Other wins and podiums:
 
-- **1st of 48** in the Piran TempO, 4 December 2022. [Results](https://top.yq.cz/event/piran-tempo/race/piran-tempo/)
-- **Overall winner** of the PreO Promo League 2021/22 (MZ21). [Standings](https://www.orientacijska-zveza.si/datoteke/rezultati/2022_03_PreOPromoLiga2021_22.pdf)
-- **3rd** in the Rak TrailO 2023 PreO sprint, 24 September 2023. [Results](https://top.yq.cz/event/rak-trailo-2023/race/rak-trailo-2023-1/)
-- **2nd** in the 3rd Vihor PreO Challenge, Ključi Brdo, Croatia, 12 April 2008. [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/preo_results_2008_04_12_E.pdf)
+- **1st of 48** in the Piran TempO, 4 December 2022.
+- **Overall winner** of the PreO Promo League 2021/22 (MZ21).
+- **3rd** in the Rak TrailO 2023 PreO sprint, 24 September 2023.
+- **2nd** in the 3rd Vihor PreO Challenge, Ključi Brdo, Croatia, 12 April 2008.
 
 National titles:
 
-- **Slovenian PreO champion 2026**. [Results](https://top.yq.cz/event/slovenian-trailo-championships-2026/race/slovenian-preo-championship-2026/)
-- **Slovenian TempO champion 2024**. [Results](https://top.yq.cz/event/dp-tempo/race/dp-tempo-1/)
-- **Slovenian PreO relay champion** with OK Azimut in 2019, 2022, 2023 and 2026, every year I ran in the relay. In 2024 I organised the championship in Logatec instead. Results: [2019](https://www.orientacijska-zveza.si/datoteke/rezultati/2019_09_DP_Stafete_TrailO_Relay_Menina.pdf) · [2022](https://www.orientacijska-zveza.si/datoteke/rezultati/2022_03_LipicaTrailO_Results.pdf) · [2023](https://www.orientacijska-zveza.si/datoteke/rezultati/2023_03_DPStafete_results.pdf) · [2026](https://top.yq.cz/series/slovenian-relay-championships-2026/results/total-results).
+- **Slovenian PreO champion 2026**.
+- **Slovenian TempO champion 2024**.
+- **Slovenian PreO relay champion** with OK Azimut in 2019, 2022, 2023 and 2026, every year I ran in the relay. In 2024 I organised the championship in Logatec instead.
 
 Other national-championship medals:
 
-- **PreO:** silver 2022 ([results](https://www.orientacijska-zveza.si/datoteke/rezultati/2022_09_MeninaTrailO2022_PreO_Results.pdf)); bronze 2014 ([results](https://www.orientacijska-zveza.si/datoteke/rezultati/2014_09_DP_PreO_results.pdf)) and 2020 ([results](https://www.orientacijska-zveza.si/datoteke/rezultati/2020_03_LipicaTrailO_PreO_Results.pdf)).
-- **TempO:** see the table below.
-
-Slovenian TempO championships, every year I competed:
-
-| Year | Venue | Overall | Among Slovenians | Ahead of me | Results |
-|---|---|---|---|---|---|
-| 2017 | Idrija | 5th | 3rd (bronze) | Renato Bettin (ITA), Krešo Keresteš, Jasminka Cindrić Perković (CRO), Aleš Poljanšek | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2017_10_DPTempO_results.pdf) |
-| 2019 | Menina planina | 4th | 2nd (silver) | Ján Furucz (SVK), Emil Kacin, Šimon Mižur (SVK) | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2019_09_DP%20TempO_Menina.pdf) |
-| 2021 | | 10th | 7th | six Slovenians and three Italians, led by Susy De Pieri (ITA) | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2021_10_DPTempO_results.pdf) |
-| 2022 | Črni Vrh nad Idrijo | 3rd | 1st | Susy De Pieri (ITA), Daniele Danieli (ITA) | [Results](https://www.orientacijska-zveza.si/datoteke/rezultati/2022_08_dptempo.html) |
-| 2023 | Črni Vrh | 2nd | 1st | Iva Lovrec (CRO) | [Results](https://top.yq.cz/event/slovenian-nc-in-tempo/race/slovenian-nc-in-tempo-1/) |
-| 2024 | | 2nd | 1st (champion) | Ján Furucz (SVK) | [Results](https://top.yq.cz/event/dp-tempo/race/dp-tempo-1/) |
-
-<!-- TODO: confirm whether 2022 and 2023 (best Slovenian, behind foreign competitors) count as national TempO titles. -->
-
-[Results in the TrailO database (TOP)](https://top.yq.cz/person/kenda-klemen/results) · [IOF Eventor profile](https://eventor.orienteering.sport/Athletes/Details/11652).
+- **PreO:** silver 2022; bronze 2014 and 2020.
+- **TempO:** silver 2019; bronze 2017.
 
 <figure class="page-figure page-figure--portrait">
   <img src="{{ '/assets/img/orienteering/preo-budapest-2022.jpg' | relative_url }}" width="800" height="1200" loading="lazy" alt="Klemen Kenda in the Slovenian national team jacket, wearing start number 175, on a forest path at a trail-orienteering event in Hungary.">
@@ -138,7 +123,7 @@ Earlier highlights:
 - coordinating timing at the **European Youth Orienteering Championships 2006**
 - running the winter and summer leagues in 2007–2009
 - organising school championships in Cerkno
-- organising the Slovenian PreO relay championship, Logatec, 2024 ([results](https://top.yq.cz/event/dp-relay/race/dp-relay))
+- organising the Slovenian PreO relay championship, Logatec, 2024
 
 **Mapping.** I have drawn and revised maps since 2005:
 
