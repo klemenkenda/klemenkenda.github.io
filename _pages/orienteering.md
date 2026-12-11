@@ -38,7 +38,7 @@ National titles:
 
 - **Slovenian PreO champion** in 2009, 2011 and 2026.
 - **Slovenian TempO champion** in 2022, 2023 and 2024.
-- **Slovenian PreO relay champion** with OK Azimut in 2019, 2022, 2023 and 2026, every year I ran in the relay. In 2024 I organised the championship in Logatec instead.
+- **Slovenian PreO relay champion** with OK Azimut in 2019, 2022, 2023 and 2026, every year I ran in the relay.
 
 <figure class="page-figure page-figure--portrait">
   <img src="{{ '/assets/img/orienteering/preo-budapest-2022.jpg' | relative_url }}" width="800" height="1200" loading="lazy" alt="Klemen Kenda in the Slovenian national team jacket, wearing start number 175, on a forest path at a trail-orienteering event in Hungary.">
@@ -103,7 +103,6 @@ Earlier highlights:
 - coordinating timing at the **European Youth Orienteering Championships 2006**
 - running the winter and summer leagues in 2007–2009
 - organising school championships in Cerkno
-- organising the Slovenian PreO relay championship, Logatec, 2024
 
 **Mapping.** I have drawn and revised maps since 2005:
 
